@@ -1,0 +1,39 @@
+Meridian Technologies — Product Roadmap 2024
+
+This document outlines the planned product investments for calendar year 2024. It is reviewed and updated quarterly. Items marked as committed have been scoped and resourced. Items marked as planned are approved but pending final resource allocation. Items marked as exploratory are under investigation and not yet committed.
+
+H1 2024 — Committed
+
+Dashboard Redesign (Q1 — Shipped)
+The legacy dashboard has been replaced with a new modular layout engine that supports user-customizable widget placement. Users can now pin up to 12 widgets from a library of 34 available data views. The new dashboard loads 2.4 seconds faster than the previous version on median hardware due to virtualized rendering and deferred data fetching.
+
+Bulk Import API (Q1 — Shipped)
+The bulk import API allows enterprise customers to programmatically upload up to 500,000 records per batch via a new asynchronous job queue endpoint. Jobs are processed with priority based on account tier. Enterprise accounts receive results in under 4 minutes for a 100,000-record import. The API includes a webhook callback system for job completion notifications.
+
+Advanced Role-Based Access Control (Q2 — In Progress)
+The current permission model supports three fixed roles: viewer, editor, and admin. The new RBAC system will allow administrators to define custom roles with granular permissions at the resource type and action level. This feature is a blocker for three enterprise contracts currently in legal review. Target release date is June 28th.
+
+Single Sign-On Expansion (Q2 — In Progress)
+SSO currently supports SAML 2.0. The Q2 release will add support for OpenID Connect, enabling integrations with providers including Okta, Azure AD, and Google Workspace through a standardized flow. This addresses a recurring request from mid-market customers who use identity providers that do not support SAML.
+
+H2 2024 — Planned
+
+AI-Assisted Search (Q3)
+A new search experience powered by semantic embeddings will replace the current keyword-based search across all resource types. Users will be able to search using natural language queries and receive ranked results based on semantic relevance rather than exact text matching. An AI-generated summary card will appear at the top of search results for queries that have a high-confidence answer in the customer's data.
+
+Mobile Offline Mode Expansion (Q3)
+Following the Q1 launch of offline mode for the document viewer on iOS, the Q3 release will extend offline support to the task manager and project timeline views on both iOS and Android. Offline changes will sync automatically when connectivity is restored with conflict resolution using a last-write-wins strategy with a manual override option.
+
+Audit Log API (Q3)
+Enterprise customers have requested programmatic access to the audit log for compliance and SIEM integration purposes. The Audit Log API will expose a paginated, filterable endpoint covering all user actions, permission changes, and data export events. Retention of audit log data will be extended from 90 days to 2 years for customers on the Enterprise plan.
+
+Data Warehouse Connectors (Q4)
+Native connectors for Snowflake, BigQuery, and Redshift will allow customers to sync their Meridian data to their own warehouse on a scheduled basis. The connectors will support full and incremental sync modes and will be configurable through the product UI without engineering involvement. This feature has been requested by 14 enterprise accounts in the past two quarters.
+
+Exploratory
+
+Real-Time Collaboration
+Investigation is underway into adding real-time multiplayer editing to the document and spreadsheet views, similar to Google Docs. The primary technical challenge is conflict resolution in the offline-capable mobile clients. A prototype is being evaluated using the Yjs CRDT library.
+
+Predictive Analytics Module
+The data science team is exploring a predictive analytics module that would surface leading indicators of customer churn, feature adoption gaps, and capacity planning needs. Early experiments show promising signal-to-noise ratios on internal data but the product definition work is not yet complete.

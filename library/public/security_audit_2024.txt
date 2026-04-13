@@ -1,0 +1,52 @@
+Meridian Technologies — Annual Security Audit Report 2024
+Conducted by: Halcyon Security Partners
+Audit Period: January 15 – February 28, 2024
+
+Executive Summary
+
+Halcyon Security Partners conducted a comprehensive security audit of Meridian Technologies' production infrastructure, application layer, and internal access controls during the period specified above. The audit included external penetration testing, internal network scanning, code review of authentication and authorization components, review of access control policies, and interviews with engineering and operations personnel.
+
+Overall, Meridian's security posture has improved materially compared to the 2022 audit. Three critical findings from 2022 have been fully remediated. The 2024 audit identified two high-severity findings, seven medium-severity findings, and fourteen low-severity findings. No critical findings were identified in this cycle.
+
+High-Severity Findings
+
+HSF-001: Insufficient Rate Limiting on Password Reset Endpoint
+The password reset endpoint at /api/v1/auth/reset accepts an unlimited number of requests from a single IP address within any time window. An attacker could use this to enumerate valid email addresses by observing differential response times and to perform denial-of-service against targeted user accounts by flooding their inbox with reset emails.
+
+Recommendation: Implement IP-based rate limiting of 5 requests per 15-minute window on the password reset endpoint. Additionally, normalize response times to prevent email enumeration.
+
+Status: Development ticket created. Targeted remediation date: April 15, 2024.
+
+HSF-002: Overly Permissive IAM Roles in AWS Production Environment
+Audit of AWS IAM roles identified three service accounts with administrator-level permissions that should be scoped to specific service operations. The data pipeline service account has full S3 read/write access across all buckets rather than being restricted to the specific buckets required for its function.
+
+Recommendation: Apply principle of least privilege to all service account IAM roles. Implement IAM Access Analyzer to continuously monitor for overly permissive policies.
+
+Status: Infrastructure team remediation in progress. Targeted completion: March 31, 2024.
+
+Medium-Severity Findings
+
+MSF-001: Missing HTTP Security Headers on Marketing Subdomain
+The marketing subdomain does not set Content-Security-Policy, X-Frame-Options, or X-Content-Type-Options headers. While the marketing subdomain does not handle authenticated sessions, missing headers increase risk of clickjacking and content injection.
+
+MSF-002: Dependency Vulnerabilities in Frontend Build
+Automated scanning of the frontend package.json identified 4 packages with known CVEs rated medium or above. Three are transitive dependencies. Recommended remediation is to update the affected packages and add automated dependency scanning to the CI pipeline.
+
+MSF-003: Audit Log Gaps for Administrative Actions
+Administrative actions performed through the internal admin panel are not consistently recorded in the audit log. Specifically, bulk user role changes and manual data corrections do not generate audit events. This creates gaps in the audit trail for compliance purposes.
+
+MSF-004: Session Token Lifetime Too Long
+User session tokens have a maximum lifetime of 30 days without requiring re-authentication. Industry best practice recommends a maximum of 24 hours for standard sessions with re-authentication for sensitive operations.
+
+MSF-005: Unencrypted Internal Service Communication
+Three internal microservices communicate over plain HTTP within the VPC. While the VPC boundary provides some protection, mTLS is recommended for all internal service communication to defend against lateral movement in a breach scenario.
+
+Positive Observations
+
+The audit team noted several areas of strong security practice. Meridian has implemented MFA enforcement for all employee accounts and all customer admin accounts. The secrets management system using HashiCorp Vault is well-configured with appropriate TTLs and audit logging. The incident response runbooks are current and the team demonstrated familiarity with them during tabletop exercises conducted as part of this audit.
+
+Conclusion
+
+Meridian Technologies maintains a reasonable security posture for a company of its size and growth stage. The two high-severity findings require prompt remediation. The medium findings should be addressed within the next two quarters. The low-severity findings are documented in the full report appendix and should be incorporated into the ongoing security backlog.
+
+The next annual audit is scheduled for Q1 2025.

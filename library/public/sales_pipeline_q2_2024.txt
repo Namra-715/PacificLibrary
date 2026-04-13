@@ -1,0 +1,40 @@
+Meridian Technologies — Sales Pipeline Review Q2 2024
+Revenue Operations | Prepared for Sales Leadership
+
+Q2 Closed Business
+
+Q2 closed with $4.2M in new ARR, 7% below the $4.5M target. Average contract value for new logos was $68,400, up 12% year-over-year. Total new logos in Q2: 61. Expansion ARR from existing customers was $1.1M, driven primarily by seat additions at three enterprise accounts and one significant upsell to the Professional tier.
+
+The top three closed deals by ARR were a $380,000 3-year contract with Forsythe Financial Group, a $290,000 2-year contract with Coastal Logistics Partners, and a $240,000 annual contract with NovaTech Solutions. All three were sourced through the enterprise sales team. Forsythe was a 14-month sales cycle that began in Q4 2022.
+
+Pipeline Health as of June 30
+
+Stage 1 (Qualified): 143 opportunities, $9.8M total value
+Stage 2 (Discovery): 89 opportunities, $7.2M total value
+Stage 3 (Proposal): 47 opportunities, $5.1M total value
+Stage 4 (Negotiation): 22 opportunities, $3.4M total value
+Stage 5 (Verbal Commit): 8 opportunities, $1.9M total value
+
+Overall pipeline coverage ratio is 3.1x against Q3 target, down from 3.6x at the same point in Q2 coverage against Q2 target. The decrease is primarily due to a slowdown in Stage 1 inflows during May, attributed to the marketing team's focus on MeridianConnect event planning at the expense of demand generation programs.
+
+Win/Loss Analysis
+
+Q2 win rate on opportunities that reached Stage 3 or later was 38%, flat compared to Q1. Of the 47 deals lost in Q2 where exit interview data was collected, the primary loss reasons were: pricing cited by 19 deals (40%), competitor feature advantage cited by 14 deals (30%), and no-decision/deal freeze cited by 11 deals (23%).
+
+The pricing sensitivity is concentrated in the SMB segment for deals under $30,000 ACV. The competitive losses were predominantly to Argent Analytics (9 deals) and to BuildFlow (5 deals). Argent continues to win on advanced reporting capabilities; the gap is expected to close when the Data Warehouse Connectors feature ships in Q4. BuildFlow wins are concentrated in the construction vertical where they have deep workflow integrations we do not currently offer.
+
+Rep Performance
+
+Of 24 quota-carrying reps, 13 achieved or exceeded quota in Q2. Five reps were between 80% and 99% of quota. Six reps were below 80% of quota. Two of the six below-quota reps are in their first quarter on quota following ramping. The other four are receiving performance coaching from their managers.
+
+Top performer was Sarah Kim on the enterprise team at 148% of quota with $892,000 in closed ARR. The SMB team top performer was Marcus Rivera at 134% of quota.
+
+Q3 Forecast
+
+Current Q3 forecast is $4.4M in new ARR based on the Stage 4 and Stage 5 pipeline plus expected Stage 3 progression. The official target is $4.8M. Achieving target requires either above-expected close rates in Stage 3 or accelerated inbound volume in July.
+
+Key deals to watch in Q3: a $750,000 opportunity with Hartwell Insurance Group currently in Stage 4, a $520,000 multi-year opportunity with Pacific Northwest Health System in Stage 3, and a $410,000 opportunity with Global Freight Solutions in Stage 4 that is in final contract review.
+
+Territory Changes
+
+Effective July 1, the Pacific Northwest territory is being split into two territories due to deal volume growth. The existing enterprise rep covering the territory will retain the top 30 accounts. A new enterprise hire starting July 8 will cover the remaining accounts and all new inbound from the region. SMB territories remain unchanged.

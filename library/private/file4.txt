@@ -1,0 +1,41 @@
+Meridian Technologies — Legal & Compliance Memorandum
+Privileged and Confidential — Attorney-Client Communication
+
+TO: Executive Leadership Team
+FROM: Office of General Counsel
+RE: Q3 Compliance Review and Contractual Obligations Summary
+DATE: October 15, 2024
+
+This memorandum summarizes material legal and compliance matters arising during Q3 2024 and outlines obligations and recommended actions for Q4. This document is protected by attorney-client privilege and should not be shared with parties outside the executive leadership team without prior written authorization from the General Counsel.
+
+I. Regulatory Compliance
+
+The company remains in compliance with all applicable data protection regulations across jurisdictions where we operate. The data processing addendum template was updated in August to reflect changes to standard contractual clauses required under European data protection law. All enterprise customers with existing agreements have been notified and provided revised documentation. As of the date of this memo, 87 percent of affected customers have executed the updated addenda.
+
+Our annual SOC 2 Type II audit is currently underway. The auditors have completed their walkthrough procedures and are in the evidence collection phase. No material exceptions have been identified to date. The audit report is expected to be available in December.
+
+II. Material Contracts
+
+Three enterprise agreements with annual contract values exceeding $1 million were renewed during Q3. All renewals were executed at or above prior-year rates with expanded scope. One renewal included an expanded data processing volume commitment that will require infrastructure capacity planning attention in Q4.
+
+A remediation plan was approved in October: a hiring freeze plus a renegotiated AWS enterprise agreement expected to save $800K annually.
+
+A vendor contract dispute arising from a service level agreement deficiency has been resolved through mediation. The settlement is subject to a confidentiality agreement and the terms have been communicated separately to the CFO and CEO. The financial impact has been accrued in Q3.
+
+III. Intellectual Property
+
+Patent prosecution continues on three pending applications related to our core retrieval technology. The patent counsel estimates allowance on at least two of the three applications within the next 12 months based on current prosecution status.
+
+A potential trade secret matter involving a former employee was investigated during Q3. After a thorough review, the matter has been resolved without litigation. The investigation did not identify any evidence of actual misappropriation. We have taken this opportunity to review and strengthen our offboarding procedures and confidentiality agreement language.
+
+IV. Employment Law
+
+There were no employment litigation matters initiated during Q3. One EEOC charge filed in the prior quarter was successfully resolved through the agency's mediation program. Legal expenses associated with employment matters in Q3 were within the budgeted range.
+
+The Q4 compensation cycle will be the first operating under the updated pay equity framework adopted earlier this year. We recommend that HR and Legal conduct a joint review of proposed merit increase allocations before final manager communications go out to identify and address any statistical outliers that could create exposure.
+
+V. Q4 Priorities
+
+Primary legal priorities for Q4 include: completing the SOC 2 audit process, executing the remaining data protection addenda, finalizing patent prosecution strategy for the three pending applications, and conducting the pay equity review ahead of the merit increase cycle. We will also be refreshing the employee handbook to incorporate policy updates that have accumulated over the past 18 months.
+
+Questions regarding any matters in this memorandum should be directed to the General Counsel.

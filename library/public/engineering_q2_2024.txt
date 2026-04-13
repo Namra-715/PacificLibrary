@@ -1,0 +1,35 @@
+Meridian Technologies — Engineering Update Q2 2024
+
+Q2 2024 Engineering Summary
+
+The second quarter delivered on most of the commitments from the Q1 roadmap while absorbing two unplanned high-priority projects driven by customer escalations. Total engineering velocity, measured in story points completed against planned, came in at 91%, the highest quarterly figure in the team's recorded history.
+
+API Gateway Launch
+
+The new API gateway went live on May 14th after a three-week staged rollout. All external API traffic now flows through the gateway layer, which provides centralized rate limiting, request logging, authentication verification, and response caching. Early metrics show a 28% reduction in redundant authentication checks and a 15% improvement in median API response time for authenticated endpoints due to gateway-level token caching.
+
+The gateway currently handles 4.2 million requests per day with a p99 latency of 38ms for the routing layer itself. Three customers reported compatibility issues with the new request signature format during the rollout; all three were resolved within 48 hours through updated SDK releases.
+
+Multi-Region Failover
+
+The EU multi-region failover project completed on June 3rd, two weeks ahead of schedule. Customer data for EU-region accounts is now replicated synchronously to a standby cluster in Frankfurt with automatic failover in under 90 seconds. This satisfies the data residency requirement that was flagged in the Q4 2023 enterprise contract negotiation with two large German customers.
+
+Testing confirmed that failover does not interrupt active WebSocket connections for more than 4 seconds, which is within the tolerance agreed with the enterprise accounts. Failover has been tested in production twice using controlled traffic switching and performed as expected both times.
+
+Kubernetes Upgrade
+
+The Kubernetes cluster upgrade from 1.26 to 1.29 was completed over a weekend maintenance window in late April. The upgrade required updates to seven internal Helm charts and the deprecation of two beta APIs that our monitoring stack had been relying on. Post-upgrade, node startup time improved by 18% and pod scheduling latency dropped by 23% on average.
+
+Unplanned Work
+
+Two significant unplanned projects consumed approximately 18% of total Q2 engineering capacity. First, a security researcher reported a potential CSRF vulnerability in the account settings flow in late April. The team validated, patched, and deployed a fix within 72 hours. A retrospective was held and CSRF protection has been added to the security checklist for all new form endpoints.
+
+Second, a major enterprise customer reported data export jobs timing out for large datasets. Investigation revealed the export system was loading entire result sets into memory before streaming. A streaming refactor was implemented and deployed, increasing maximum export size from 500MB to 8GB with no timeout issues.
+
+Kafka Pipeline Progress
+
+The real-time event streaming pipeline using Apache Kafka reached internal prototype stage by end of May as planned. The prototype processes user activity events at a rate of 80,000 events per second on the test cluster. Full production deployment is targeted for Q3 with initial use cases in real-time analytics and fraud detection.
+
+Engineering Headcount
+
+Headcount ended Q2 at 47, with three additional engineers joining the data platform team. One senior backend engineer resigned in June and backfill recruiting is in progress. The team completed a round of mid-year performance reviews with 91% of engineers receiving a rating of meets or exceeds expectations.

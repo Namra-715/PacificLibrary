@@ -1,0 +1,50 @@
+Meridian Technologies — Product Launch Notes Q3 2024
+Product Team
+
+This document covers the three major feature launches in Q3 2024: AI-Assisted Search, the Audit Log API, and Mobile Offline Mode Expansion. Each section includes the launch rationale, key decisions made during development, known limitations at launch, and early adoption data.
+
+AI-Assisted Search
+
+Launch Date: August 12, 2024
+Plan Owner: Priya Ranganathan, PM3
+Engineering Lead: Daniel Cho, Staff Engineer
+
+Rationale: Customer interviews conducted in Q1 identified search as the highest-friction workflow in the product. 68% of participants reported that keyword search required them to recall exact terminology from their data, making search unreliable for users who had not personally entered the data. Semantic search addresses this by matching user intent rather than exact strings.
+
+Key Decisions: The team evaluated three embedding approaches: running a local embedding model on the application servers, using OpenAI's text-embedding API, and using a semantic search SaaS provider. The local model approach was rejected due to hardware cost and operational complexity. The OpenAI approach was rejected due to concerns about sending customer data to a third-party AI provider without a clear data processing agreement framework. The team selected a self-hosted sentence-transformer model (all-MiniLM-L6-v2) deployed on three dedicated GPU instances, keeping all customer data within Meridian's infrastructure.
+
+The AI summary card feature was added late in the development cycle based on a prototype demo shown to five customers who were uniformly enthusiastic. The feature was delivered in time for launch despite the compressed timeline by scoping it narrowly: summary cards are only generated for queries where the top search result has a similarity score above 0.85.
+
+Known Limitations at Launch: Summary cards are English-language only at launch. The semantic index is rebuilt nightly, meaning records created in the last 24 hours may not appear in semantic search results (they still appear in the legacy keyword search which continues to run in parallel). The semantic index currently covers the five primary object types; five additional object types are planned for Q4.
+
+Early Adoption: As of September 30, 74% of active users have performed at least one semantic search query. Repeat usage is high: among users who performed their first semantic search in the first week after launch, 89% performed additional semantic searches in the following two weeks. Three customers have reached out to ask about API access to the semantic search capabilities for their own applications, which the product team is evaluating as a potential Q1 2025 roadmap item.
+
+Audit Log API
+
+Launch Date: September 5, 2024
+Plan Owner: Marcus Webb, PM2
+Engineering Lead: Sophie Laurent, Senior Engineer
+
+Rationale: Enterprise customers in regulated industries (financial services, healthcare, legal) require the ability to export audit log data into their SIEM (Security Information and Event Management) systems for compliance monitoring. Three customers had made this a condition of contract renewal. The feature was prioritized to secure those renewals, which together represent $840,000 ARR.
+
+Key Decisions: The team debated whether to expose raw database-level events or higher-level business events. The decision was to expose business events (user_logged_in, record_created, permission_changed, data_exported, etc.) rather than raw SQL operations. This is more useful for compliance purposes and avoids exposing internal implementation details that could change without notice.
+
+The data retention extension to 2 years was included in this release rather than as a separate initiative because migrating existing Enterprise customers' audit data to the new longer retention storage was a one-time operation that was most efficient to run alongside the new API infrastructure.
+
+Known Limitations at Launch: The API does not yet support webhook-based real-time delivery of audit events; polling is required. Real-time delivery via webhooks is planned for Q4. The API covers 34 of the 51 total audit event types at launch; the remaining 17 (primarily related to the new AI search feature and the offline sync system) will be added in October.
+
+Early Adoption: The three enterprise customers who requested the feature have all completed integration. One additional customer discovered the feature through the product changelog and completed an integration unprompted. An onboarding guide for common SIEM integrations (Splunk, Elastic, Microsoft Sentinel) has been published in the documentation.
+
+Mobile Offline Mode Expansion
+
+Launch Date: September 18, 2024 (iOS) / October 1, 2024 (Android)
+Plan Owner: Kenji Watanabe, PM2
+Engineering Lead: Aaliya Sharma, Senior Engineer (iOS), Ben Torres, Senior Engineer (Android)
+
+Rationale: Offline mode for the document viewer launched in Q1 and was the most positively reviewed feature in the Q1 release survey (4.7/5.0 average rating). 31% of mobile users in a post-launch survey reported using offline mode on a weekly basis. The most requested extension in the same survey was offline support for the task manager, cited by 58% of respondents.
+
+Key Decisions: The sync conflict resolution strategy was the most debated design decision. Three options were considered: last-write-wins (simple but can silently discard changes), first-write-wins (prevents overwriting but confusing for users who expect their changes to save), and explicit conflict resolution (requires user action but preserves all changes). The team chose explicit conflict resolution after user testing showed that silent data loss was unacceptable to the majority of test participants regardless of how rarely it occurred.
+
+Known Limitations at Launch: Offline mode for the project timeline view is not available at iOS launch (planned for November update). Offline support for file attachments is not yet available; users can view previously cached attachments but cannot add new attachments while offline. The conflict resolution flow has been simplified for launch and will be enhanced with a side-by-side diff view in Q4.
+
+Early Adoption: After two weeks on iOS, 24% of active iOS users have enabled offline mode for the task manager, compared to 19% who had previously enabled it for the document viewer only. Average session length for users with offline mode enabled is 34% longer than for users without offline mode, consistent with the Q1 document viewer offline mode data.

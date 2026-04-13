@@ -1,0 +1,50 @@
+Meridian Technologies — Enterprise Sales Playbook
+Revenue Operations | Updated Q2 2024
+
+This playbook covers the end-to-end enterprise sales process for opportunities with expected ACV above $75,000. It is intended for enterprise account executives and their managers. SMB and mid-market plays are covered in separate playbooks.
+
+Qualification
+
+All enterprise opportunities must pass MEDDPICC qualification before entering Stage 2. Each element must be documented in the Salesforce opportunity record.
+
+Metrics: What measurable business outcome will the customer achieve? Typical Meridian metrics include reduction in manual data entry hours per week, decrease in report generation time, improvement in data accuracy rate, or reduction in compliance audit preparation time. Quantify the current state and target state in dollar terms where possible.
+
+Economic Buyer: Who has budget authority for this purchase? For enterprise deals, the economic buyer is typically a VP or C-level executive. If you have not had a direct conversation with the economic buyer by Stage 3, the deal is at risk.
+
+Decision Criteria: What criteria will the customer use to evaluate vendors? Get the full list of requirements in writing. Flag any criteria where Meridian is not clearly competitive and develop a plan to address or reframe.
+
+Decision Process: What is the approval process? Who needs to sign? What are the typical timelines for legal review and IT security review? Enterprise deals commonly take 4-8 weeks in legal and security review after verbal commit. Build this into your close date forecast.
+
+Paper Process: Who initiates the contract? What redlines are typical? Has the customer's legal team worked with SaaS vendors of our size before? Sophisticated legal teams move faster.
+
+Identify Pain: What is the compelling event that makes the customer need to solve this now? No compelling event means no urgency and deals without urgency slip. Common compelling events: audit deadline, cost reduction mandate, competitive pressure, departure of the person who managed the manual workaround.
+
+Champion: Who inside the customer organization is selling Meridian internally when you are not in the room? Your champion must have organizational credibility and personal motivation to see the deal close. Validate champion strength by testing their ability to get you access to the economic buyer and to provide internal documents like security requirements and procurement timelines.
+
+Competition: Who else is in the deal? What is their relationship with the customer? Have they already done a proof of concept? Deals where a competitor has an entrenched champion are significantly harder to win.
+
+Discovery Best Practices
+
+The first discovery call should be with your champion and ideally one additional stakeholder. Aim for 45-60 minutes. Spend the first 20 minutes asking open-ended questions about their current process, pain points, and what prompted them to evaluate solutions now. Resist the urge to demo in the first call — customers who receive a demo before they have articulated their pain are less engaged and harder to advance.
+
+Use the SPIN framework for discovery questions. Situation questions establish context (how many people use your current system? how often do you run these reports?). Problem questions surface pain (what happens when the data is inaccurate? how long does that take to fix?). Implication questions deepen the pain (what does a delayed report mean for the business decisions that depend on it?). Need-payoff questions get the customer to articulate the value of solving the problem (if you could eliminate that manual step, what would your team be able to focus on instead?).
+
+Record all discovery calls with the customer's permission. Share the recording and a summary with your manager after key discovery calls. Use Gong for call recording and analysis.
+
+The Proof of Concept
+
+Enterprise deals above $150,000 ACV commonly require a proof of concept. The POC should be scoped to no more than 4 weeks with defined success criteria agreed in writing before it begins. Undefined POCs extend indefinitely and rarely close.
+
+A POC success criteria document should specify: the use cases to be tested, the data sets to be used, the individuals who will participate, the metrics that will determine success, and the date by which a go/no-go decision will be made. Get the economic buyer to co-sign this document.
+
+Assign a dedicated solutions engineer to all POCs for deals above $200,000 ACV. The solutions engineer owns the technical success of the POC. The AE owns the commercial relationship and the process toward close.
+
+Negotiation
+
+Price discounting authority is: AE — up to 10%, Sales Manager — up to 15%, VP Sales — up to 20%, CEO — above 20%. Multi-year contracts receive an additional 5% (2-year) or 10% (3-year) discount. Discounts are a tool, not a default — establish value before discussing price.
+
+Common customer asks and responses: request to remove a feature module (counter with a bundled pricing rationale), request for extended payment terms (acceptable for multi-year deals, flag to finance), request to shorten the contract term (acceptable if ACV is maintained or increased on a per-month basis), request to add a performance SLA (escalate to VP Sales and Legal — SLAs with financial penalties require careful scoping).
+
+Closed-Lost Process
+
+All closed-lost opportunities must have an exit interview requested within 5 business days of marking the opportunity lost. Acceptance rate for exit interview requests is 40-50%. Completed exit interviews are logged in Salesforce with the loss reason, competitor selected (if applicable), and key learning. Revenue Operations reviews closed-lost data monthly and shares findings with the sales and product teams.

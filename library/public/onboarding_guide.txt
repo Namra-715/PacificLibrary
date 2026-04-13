@@ -1,0 +1,59 @@
+Meridian Technologies — New Employee Onboarding Guide
+
+Welcome to Meridian Technologies. This guide walks you through everything you need to do in your first two weeks. Your onboarding buddy and your manager will also be in touch to help you navigate your first month.
+
+Before Day One
+
+You will receive an email from People Operations with a link to complete your new hire paperwork in Workday. Please complete all forms at least 48 hours before your start date. This includes your I-9 documentation, tax withholding forms, direct deposit setup, and benefits enrollment. If you have questions about any of the forms, contact people@meridiantech.internal.
+
+You will receive a separate email from IT with instructions to set up your company email account and complete identity verification. Your laptop will be shipped to your home address or available for pickup at the office depending on your arrangement.
+
+Day One
+
+Your manager will greet you at 9 AM either in person or over video call. The first day is structured as follows:
+
+9:00 AM — Welcome meeting with your manager. Review your role, team structure, and first 30-day goals.
+10:30 AM — IT setup session. A member of IT will help you configure your laptop, install required software, set up MFA, and connect to the VPN.
+12:00 PM — Team lunch (in person or virtual depending on your location).
+2:00 PM — Company orientation video. A 90-minute recorded overview of Meridian's mission, products, customers, and culture. Available in the Learning Management System.
+4:00 PM — Meet with your onboarding buddy for an informal chat.
+
+Week One Checklist
+
+Complete company orientation video and acknowledgment quiz in the LMS.
+Read and acknowledge the Code of Conduct, Information Security Policy, Remote Work Policy, and Acceptable Use Policy. All are available in the Policy Hub on the intranet.
+Set up your Slack profile with a photo, your role, and your pronouns if you choose.
+Join the required Slack channels: #general, #announcements, #your-team-channel, #random.
+Schedule 1:1 introduction meetings with each of your immediate teammates.
+Complete the Meridian product walkthrough (self-paced, approximately 3 hours) in the LMS.
+Request access to the systems you need through the IT access request form in ServiceNow. Your manager's approval is required for most systems.
+Complete Security Awareness Training Module 1 in the LMS. This module is mandatory and must be completed within 14 days of your start date.
+
+Week Two Checklist
+
+Shadow at least two customer calls or internal team meetings relevant to your role.
+Complete your first 1:1 with your manager and discuss your 30/60/90 day plan.
+Set up your development environment if you are in an engineering role. Follow the setup guide in the Engineering Wiki.
+Attend your first team standup, sprint planning, or equivalent regular team meeting.
+Read the last two quarterly company all-hands recaps in the All-Hands Archive on the intranet.
+Complete Security Awareness Training Module 2.
+Set up your expenses account in Expensify and review the Travel and Expenses policy.
+
+Key Systems
+
+Workday: HR, payroll, time off requests
+ServiceNow: IT requests, access provisioning
+Slack: Team communication
+Confluence: Internal wiki and documentation
+Jira: Project and issue tracking (engineering and product teams)
+Salesforce: CRM (sales, account management, customer success)
+Expensify: Expense reporting
+Greenhouse: Recruiting (for managers involved in hiring)
+Looker: Business intelligence and reporting
+PagerDuty: On-call management (engineering and operations)
+
+Getting Help
+
+Your first point of contact for any question is your onboarding buddy. For HR questions, contact people@meridiantech.internal. For IT issues, submit a ticket in ServiceNow or visit the IT help desk channel in Slack at #it-help. For questions about your role or team, talk to your manager.
+
+If at any point in your first 90 days you feel you are not getting the support you need, you are encouraged to reach out directly to your skip-level manager or to the People Operations team. We are committed to a positive onboarding experience for everyone.

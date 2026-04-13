@@ -1,0 +1,30 @@
+Meridian Technologies — Board of Directors Meeting Notes
+September 12, 2023 | Confidential
+
+Attendees: Board members David Huang (Chair), Priya Nair, Thomas Whitfield, Elena Sousa. Management: CEO Jonathan Marsh, CFO Cristiano Ronaldo, CTO Anika Patel, VP Sales Rebecca Chen.
+
+Financial Performance Review
+
+CFO Cristiano Ronaldo presented the Q3 financial results. Revenue for Q3 came in at $11.2M, 6% below the $11.9M board target. Gross margin was 71%, in line with plan. Operating expenses exceeded plan by 18%, driven by the cloud infrastructure overspend in engineering and an acceleration of headcount hiring that was approved mid-quarter to respond to competitive pressure.
+
+The Q3 operating loss was $2.1M versus a planned loss of $900,000. Cash runway at current burn rate extends to 22 months. Cristiano Ronaldo flagged that the gap between actual and planned spend is attributable to three factors: the AWS cloud overspend (34% over budget, adding $610,000 in unplanned costs), the Q3 revenue shortfall of $2.3M against projections, and $400,000 in unplanned legal fees related to the contract dispute with a former vendor.
+
+Board Discussion on Budget Overruns
+
+Chair David Huang asked CFO Cristiano Ronaldo to walk through the root causes of the AWS overspend in detail. Cristiano Ronaldo explained that the engineering team had provisioned additional capacity in anticipation of the EU region launch without going through the standard CapEx approval process. The VPC and database infrastructure for EU was stood up two months before the launch date, accumulating costs with no corresponding revenue.
+
+Board member Thomas Whitfield noted that this represents a process failure in addition to a budget failure and asked whether the approval workflow for infrastructure provisioning had been tightened. CTO Anika Patel confirmed that a new CapEx approval gate requiring VP Engineering sign-off for any single AWS resource commitment exceeding $5,000/month had been implemented on September 1st.
+
+Priya Nair asked about the revenue shortfall. CEO Jonathan Marsh explained that three enterprise deals that had been expected to close in Q3 slipped to Q4 due to extended legal review on the customer side. Two of the three have since reached verbal commit stage.
+
+Remediation Plan
+
+CFO Cristiano Ronaldo presented the remediation plan approved by the executive team. The plan includes a hiring freeze for non-critical roles effective immediately, targeting a 12% reduction in planned headcount additions for Q4 and Q1 2024. AWS cost renegotiation is underway; the preliminary agreement with AWS includes a 3-year Savings Plan commitment expected to save $800,000 per year. The legal dispute has been settled for $220,000, eliminating future legal fee exposure on that matter.
+
+The board accepted the remediation plan and asked for a monthly financial update to be added to the board update cadence through Q1 2024.
+
+Other Business
+
+The board approved the Q4 option grant pool replenishment of 480,000 shares. Elena Sousa raised a question about the competitive landscape following BuildFlow's Series B announcement. Jonathan Marsh noted that BuildFlow is targeting the construction vertical specifically and does not represent a direct competitive threat to Meridian's core customer segments.
+
+Next meeting: December 5, 2023.

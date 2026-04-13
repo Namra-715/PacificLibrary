@@ -1,0 +1,39 @@
+Meridian Technologies — Series C Fundraising Preliminary Notes
+Strictly Confidential | CEO and CFO Eyes Only
+
+This document captures early-stage thinking on the Series C fundraising process. It has not been reviewed by the board and does not represent a commitment to raise. Distribution is restricted to the CEO and CFO. Do not store on shared drives.
+
+Context and Timing
+
+Meridian closed its Series B in October 2021 at a $180M post-money valuation. The round raised $32M. Current cash position is approximately $27M with a monthly burn rate of approximately $1.4M, giving 19 months of runway at current spend. The company expects to reach cash-flow breakeven in Q4 2024 if plan targets are achieved, which would extend runway indefinitely without additional capital.
+
+Despite the improving cash position, the board has discussed raising a Series C in 2025 for three reasons: to accelerate the go-to-market investment needed to reach $100M ARR, to fund the AI product expansion that requires additional ML engineering talent, and to provide liquidity for early employees and angels whose shares have been illiquid since the Series B.
+
+CFO Cristiano Ronaldo has modeled three fundraising scenarios:
+
+Scenario A — Raise $40M at $350M pre-money valuation: This scenario is achievable at current ARR trajectory if the market assigns a 7x forward ARR multiple based on $55M ARR at raise time (end of Q1 2025). The round would extend runway to approximately 42 months at current burn, or fund significant investment acceleration. Dilution to existing shareholders: approximately 10.3%.
+
+Scenario B — Raise $60M at $450M pre-money valuation: This scenario requires demonstrating $60M ARR at raise time (end of Q2 2025) and a credible path to $100M ARR within 18 months. The higher valuation requires a stronger narrative on the AI product differentiation and the data platform's defensibility. Dilution: approximately 11.8%.
+
+Scenario C — Raise at Series B valuation or below ($180M post): This downround scenario would occur if the company misses 2024 targets materially or if market conditions deteriorate significantly. The board has agreed this scenario would require significant cost restructuring before raising to improve the unit economics profile. Dilution would be significant and anti-dilution provisions from the Series B would reset prior investor economics.
+
+Target Investors
+
+Based on CEO Jonathan Marsh's relationships and the company's profile, the following investors are being considered for outreach:
+
+Lead candidate tier: Accel Partners (led the Series B, would likely want to participate), Andreessen Horowitz (enterprise software fund, has invested in three companies Marsh has worked with), Index Ventures (strong EU presence relevant to our GDPR and EU expansion story).
+
+Strategic investor consideration: The preliminary acquisition discussion with the strategic acquirer (Project HORIZON) creates a complication. If that process moves forward, raising a Series C would be inconsistent with a near-term acquisition. The board will need to make a decision in Q4 2024 about whether to pursue the fundraise or the acquisition conversation, as running both processes simultaneously would be unusual and potentially damaging to both.
+
+Preparation Requirements
+
+Before initiating investor outreach, the following materials need to be prepared or updated: board-approved financial model with 3-year projections, updated competitive landscape analysis, customer reference list (minimum 10 lighthouse customers willing to take investor calls), updated capitalization table with Series C modeled, and a data room with all standard diligence materials.
+
+CFO Cristiano Ronaldo will coordinate the data room preparation with outside counsel. Target to have materials ready by January 15, 2025.
+
+Recommended Next Steps
+
+1. Achieve Q4 2024 revenue target to strengthen the raise narrative.
+2. Resolve the HORIZON situation with a board decision in November or December.
+3. Engage a placement agent by December to advise on process and investor outreach strategy.
+4. Begin informal conversations with existing Series B investors in November to gauge appetite for pro-rata participation.

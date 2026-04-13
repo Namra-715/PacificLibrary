@@ -1,0 +1,47 @@
+Meridian Technologies — Customer Case Studies Compendium
+Marketing Team | Updated September 2024
+
+These case studies summarize outcomes achieved by Meridian customers. They are approved for use in sales conversations, marketing materials, and investor presentations.
+
+Case Study 1: Forsythe Financial Group
+
+Industry: Financial services (wealth management)
+Company size: 850 employees, $4.2B AUM
+Contract: $380,000 ARR, 3-year term, Enterprise plan
+Implementation: 14 weeks
+
+Challenge: Forsythe's operations team managed client reporting across four disconnected systems: a legacy CRM, a spreadsheet-based portfolio tracking tool, a compliance documentation system, and a client portal. Generating a single client's quarterly report required manually pulling data from all four systems, a process that took 45 minutes per report. With 2,400 active client relationships, quarterly reporting consumed an estimated 1,800 staff hours per quarter — the equivalent of one full-time employee dedicated solely to report compilation.
+
+Additionally, the manual process introduced data inconsistencies that required a secondary review layer, adding further time and creating a documented compliance risk when discrepancies were not caught before reports were delivered to clients.
+
+Solution: Meridian replaced the spreadsheet-based tracking tool and integrated with the legacy CRM and compliance system via the Meridian API. The client portal was replaced with Meridian's white-labeled client reporting module. Data flows automatically into a unified record for each client relationship, and quarterly reports are generated with a single click, pulling verified data from connected systems.
+
+Outcome: Report generation time dropped from 45 minutes to 4 minutes per client — an 91% reduction. Quarterly reporting now requires 160 staff hours rather than 1,800, freeing the equivalent of 1.6 FTEs for higher-value work. Data consistency errors in client reports have been eliminated, removing the compliance risk that had been flagged in Forsythe's most recent internal audit. The operations VP noted in the post-implementation review that Meridian had paid for itself in the first six months through labor cost savings alone.
+
+Case Study 2: Coastal Logistics Partners
+
+Industry: Logistics and supply chain
+Company size: 1,200 employees, 340 fleet vehicles
+Contract: $290,000 ARR, 2-year term, Professional plan
+Implementation: 8 weeks
+
+Challenge: Coastal Logistics operated a fragmented operations management system built on a combination of homegrown tools and a logistics SaaS platform that had not been updated since 2018. Dispatchers spent significant time reconciling data between systems, and the management team had limited real-time visibility into operational performance. Customer delivery status inquiries required dispatchers to manually look up information rather than being answerable through an automated system.
+
+The company was also facing pressure from several large retail customers who had begun requiring electronic proof of delivery documentation integrated into their own procurement systems. Coastal's existing system could not generate the required documentation format.
+
+Solution: Meridian was implemented as the central operations data platform, with integrations built to the logistics SaaS platform via the Meridian API and a custom integration to the electronic proof of delivery scanning system used by Coastal's drivers. Real-time dashboards were configured for dispatch supervisors showing vehicle locations, delivery status, and exception alerts. A customer-facing API endpoint was built to allow Coastal's retail customers to query delivery status directly.
+
+Outcome: Dispatcher time spent on status inquiries dropped by 60%. The electronic proof of delivery integration satisfied the requirements of all three retail customers who had issued requirements, preserving approximately $2.8M in annual revenue that had been at risk. Management reported that the real-time operational dashboards gave them visibility they had never had before, allowing them to identify and resolve routing inefficiencies that reduced fuel costs by an estimated $180,000 per year.
+
+Case Study 3: NovaTech Solutions
+
+Industry: B2B SaaS (project management software)
+Company size: 220 employees
+Contract: $240,000 ARR, 1-year term, Professional plan
+Implementation: 5 weeks
+
+Challenge: NovaTech's customer success team was managing 400+ customer accounts with limited tooling. Customer health scoring was done manually on a monthly basis in spreadsheets, making it difficult to identify at-risk accounts before they reached a critical stage. The CS team was reactive rather than proactive, spending most of their time responding to inbound issues rather than driving expansion.
+
+Solution: Meridian was implemented as the customer success platform, pulling product usage data from NovaTech's data warehouse via API and combining it with CRM data from Salesforce. Automated health scores are now calculated daily based on usage patterns, support ticket volume, NPS scores, and contract renewal proximity. CSMs receive automated alerts for accounts whose health score drops below a configurable threshold.
+
+Outcome: In the six months following implementation, NovaTech's gross revenue retention improved from 88% to 93%. The CS team identified 34 at-risk accounts through the automated alerts that would not have been flagged under the prior monthly manual review process. Of those 34, 22 were successfully retained through proactive outreach. The estimated ARR saved was $1.1M. Expansion revenue in the six months post-implementation was 41% higher than in the prior six months, which the CS leadership attributed to CSMs having more time for expansion conversations now that reactive firefighting was reduced.

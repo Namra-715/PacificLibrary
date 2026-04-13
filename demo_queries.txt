@@ -1,0 +1,151 @@
+PACIFIC LIBRARY — DEMO QUERIES
+================================
+Run these in sequence for best results. Use the Ask AI tab for agentic retrieval and
+token savings, the Search tab for individual chunk scores and cache badges.
+
+────────────────────────────────────────────────────────────────
+QUERY 1 — Single-file public answer (baseline)
+────────────────────────────────────────────────────────────────
+Role:  public
+Query: "What database technology does Meridian use for real-time analytics and why was it chosen?"
+
+Source file:  data_platform_update_q2.txt (public)
+What it hits: ClickHouse selected over Redshift — benchmark queries dropped from 4.2s to 180ms.
+
+Tests: Basic semantic search on a factual question with a clear single-source answer.
+       Agentic should finish in 1–2 rounds using only the relevant chunk.
+       Token savings bar will show significant reduction vs the full library equivalent.
+
+────────────────────────────────────────────────────────────────
+QUERY 2 — Private info: admin vs public contrast
+────────────────────────────────────────────────────────────────
+Role:  public first → then switch to admin
+Query: "Who is the CFO of Meridian Technologies?"
+
+Source files: board_meeting_notes_q3.txt (private), series_c_fundraising_notes.txt (private)
+Answer (public):  No answer — the CFO's name only appears in private files.
+Answer (admin):   Cristiano Ronaldo — named explicitly in both private documents.
+
+Tests: Permission enforcement. Public role cannot see private chunks at all —
+       chunks are filtered before embedding scoring, not after. Switching to admin
+       and re-running returns the correct name from the board meeting notes.
+
+────────────────────────────────────────────────────────────────
+QUERY 3 — Hiring freeze: partial public answer vs full admin answer
+────────────────────────────────────────────────────────────────
+Role:  public first → then switch to admin
+Query: "Was there a hiring freeze at Meridian? When and why?"
+
+Source files (public sees):  company_handbook.txt — confirms the Q4 2024 freeze and which
+                              roles were affected, but gives no reason for it.
+Source files (admin also sees): board_meeting_notes_q3.txt — full context: AWS overspend 34%
+                              over budget, Q3 revenue shortfall of $2.3M, CFO remediation plan.
+
+Tests: Same query, materially different depth of answer by role. Public gets the "what";
+       admin gets the "what + why + how much." The most realistic demo of why role
+       separation matters — the public file intentionally omits the financial motivation.
+
+────────────────────────────────────────────────────────────────
+QUERY 4 — Multi-file public answer (churn detection story)
+────────────────────────────────────────────────────────────────
+Role:  public
+Query: "How does Meridian detect customers who are at risk of churning and what happens when one is flagged?"
+
+Source files (both public):
+  - data_platform_update_q2.txt: churn propensity model — trained on health + usage data,
+    71% detection rate within 90 days, deployed to production June 2024, scores weekly.
+  - customer_success_report_q2.txt: health score thresholds, escalation procedures —
+    threshold lowered from 40 to 50, automated alert to CSM + manager after 30 days at risk.
+
+Tests: Neither file alone gives a complete answer. Agentic fetches the most relevant chunk
+       first, then round 2 pulls the complementary chunk from the other file. If the answer
+       still feels incomplete, click "+ Add more context" to pull additional chunks.
+
+────────────────────────────────────────────────────────────────
+QUERY 5 — Full Q3 financial story (admin, spans 4 files)
+────────────────────────────────────────────────────────────────
+Role:  admin
+Query: "What happened with the Q3 budget overrun at Meridian and what was the remediation plan?"
+
+Source files:
+  - file1.txt (public):                 Q3 revenue shortfall totaled $2.3M, 18% over projections
+  - file2.txt (public):                 Engineering cloud overspend ran 34% over budget
+  - board_meeting_notes_q3.txt (private): Full CFO presentation, root cause (EU infra provisioned
+                                          early without CapEx approval), board Q&A, full numbers
+  - file4.txt (private):                Remediation plan — hiring freeze + AWS 3-yr Savings Plan
+                                        expected to save $800K/yr, legal dispute settled for $220K
+
+Tests: Agentic retrieval shines here. The answer requires facts scattered across 4 documents.
+       Only the 4–6 most relevant chunks are fetched. Token savings bar should show 85–90%
+       reduction vs the full library equivalent. Use "+ Add more context" if any detail is missing.
+
+────────────────────────────────────────────────────────────────
+QUERY 6 — Exact cache hit (run AFTER query 4, same role)
+────────────────────────────────────────────────────────────────
+Role:  public
+Query: "How does Meridian detect customers who are at risk of churning and what happens when one is flagged?"
+       (identical to query 4)
+
+Expected: Instant — exact cache hit. Green "cache HIT" badge appears in the Ask AI tab.
+          retrieval_ms ≈ 0ms.
+
+Tests: Level 1 cache — free in-memory dict lookup keyed by "{role}:{query_lower}".
+       No embedding call, no DB read. Pure dict.get().
+
+────────────────────────────────────────────────────────────────
+QUERY 7 — Semantic cache hit
+────────────────────────────────────────────────────────────────
+Role:  public
+Query: "What is Meridian's approach to identifying customers likely to cancel their subscription?"
+
+Expected: If cosine similarity against query 4's cached embedding is ≥ 0.92, returns a
+          cache hit. Same chunks as query 4. If it misses (score < 0.92), you get fresh
+          search results — still correct, just uncached.
+
+Tests: Level 2 cache — embed the new query, compare against all cached query embeddings
+       in SQLite, return the best match above the 0.92 threshold. Slightly different wording
+       of the same question should usually hit. Completely different phrasing might miss.
+
+────────────────────────────────────────────────────────────────
+QUERY 8 — Maximum token savings
+────────────────────────────────────────────────────────────────
+Role:  admin
+Query: "Give me a complete summary of Meridian's Q3 financial performance including revenue, costs, and what corrective actions were taken."
+
+Expected: Agentic fetches only the 4–6 most relevant chunks (~3,000–5,000 tokens) vs the
+          full library equivalent of ~35,000 tokens. Token savings bar should show 85–92%
+          reduction. Use "+ Add more context" to pull in more detail if needed.
+
+Tests: The headline benchmark — a specific financial question where the answer lives in
+       4 documents out of 34. This is the clearest demonstration of why agentic retrieval
+       matters: focused, cheap, and fast.
+
+────────────────────────────────────────────────────────────────
+QUERY 9 — Chunk cache partial hit (visible in Search tab)
+────────────────────────────────────────────────────────────────
+Role:  public
+Query: "What are Meridian's customer retention metrics and marketing strategy for Q3?"
+
+Source files: customer_success_report_q2.txt, marketing_strategy_q3_2024.txt
+
+Pre-condition: Run query 4 first (which fetches customer_success chunks).
+
+Expected: After running query 4, the customer_success chunks are in the chunk cache.
+          This query will retrieve them from the chunk cache (blue "cached" badge in Search tab)
+          while fetching marketing_strategy chunks fresh from DB.
+
+Tests: Level 3 chunk cache — partial reuse across different queries that share relevant chunks.
+       Best seen in the Search tab where individual chunk cards show the "cached" badge.
+
+────────────────────────────────────────────────────────────────
+USAGE TIPS
+────────────────────────────────────────────────────────────────
+- Search tab:    see individual chunk similarity scores and cache badges per chunk
+- Ask AI tab:    agentic retrieval — fetches only the chunks needed to answer; token savings
+                 bar shows how much less was used vs sending the full library
+- Add more context: click if the answer feels incomplete — pulls 5 more chunks and refines
+- Role toggle:   persists between queries; switch before re-running to compare public vs admin
+- Clear cache:   resets all in-memory caches + SQLite query_cache — use between query series
+                 to test cold vs warm cache behavior
+- Auto-ingest:   library files are watched continuously; any file added, edited, or deleted
+                 is synced to the DB within 1 second (backend) or on next MCP startup

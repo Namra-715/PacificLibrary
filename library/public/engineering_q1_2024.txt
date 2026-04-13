@@ -1,0 +1,29 @@
+Meridian Technologies — Engineering Update Q1 2024
+
+The first quarter of 2024 saw significant progress across all engineering verticals. The platform team successfully completed the migration of our core authentication service to a stateless JWT-based architecture, reducing session store load by 62% and eliminating a persistent bottleneck that had affected login latency during peak traffic windows.
+
+Backend Infrastructure
+
+The backend infrastructure team shipped twelve production releases in Q1, averaging one release every six working days. Mean time to deploy dropped from 47 minutes to 19 minutes following the rollout of our new CI/CD pipeline built on GitHub Actions with parallelized test suites. Flaky test rate fell from 8.3% to 1.1% after a dedicated two-week effort to isolate and fix non-deterministic tests in the integration suite.
+
+Database query optimization work in January resulted in a 34% reduction in p95 read latency across the primary Postgres cluster. The team added eleven composite indexes after profiling slow query logs and identified three N+1 query patterns in the reporting module that were generating excessive load during end-of-month billing runs.
+
+Frontend and Mobile
+
+The frontend team completed a full migration from Create React App to Vite, cutting local development cold-start times from 28 seconds to under 4 seconds. The bundle size for the main application chunk decreased by 41% through aggressive code splitting and lazy loading of route-level components.
+
+Mobile shipped version 4.2 of the iOS app and version 4.1 of the Android app. The iOS release introduced offline mode for the document viewer, which had been the top-requested feature in the Q4 2023 customer survey. Android version 4.1 resolved seventeen crash reports that had accumulated in the crash reporting dashboard since November.
+
+Platform Reliability
+
+The SRE team reported 99.94% uptime for Q1, just below the 99.95% target. Two incidents exceeded the fifteen-minute SLO threshold. The first was a forty-minute partial outage on February 8th caused by an unexpected interaction between a scheduled database vacuum job and a surge in write traffic from a bulk import feature launch. The second was a twenty-two minute degradation on March 19th traced to a misconfigured load balancer health check interval that caused premature instance removal during a rolling deployment.
+
+Both incidents resulted in postmortems with action items tracked in the incident management system. Remediation work for the February incident is scheduled for Q2 and includes adding write traffic circuit breakers during maintenance windows.
+
+Hiring and Team Growth
+
+Engineering headcount grew from 38 to 44 in Q1. Six new engineers joined across backend, frontend, and the newly formed data platform team. Attrition was zero for the quarter, the first time that has occurred since Q2 2022. The team completed 94 technical interviews and extended 11 offers with an acceptance rate of 73%.
+
+Looking Ahead to Q2
+
+Q2 priorities include the launch of the new API gateway layer, completion of the multi-region failover project for the EU data residency requirement, and a planned upgrade of the Kubernetes cluster from version 1.26 to 1.29. The data platform team will begin work on the real-time event streaming pipeline using Apache Kafka, with the first internal prototype targeted for end of May.

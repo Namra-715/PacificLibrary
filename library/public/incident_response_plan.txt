@@ -1,0 +1,61 @@
+Meridian Technologies — Incident Response Plan
+Security & Engineering | Version 2.0 | Updated October 2024
+
+1. Purpose
+
+This plan defines the procedures for detecting, responding to, and recovering from security and operational incidents affecting Meridian Technologies' systems and customer data. It applies to all employees and contractors who may be involved in incident response.
+
+2. Incident Classification
+
+P1 — Critical: Active data breach, ransomware, complete service outage affecting all customers, or confirmed unauthorized access to production systems. Requires immediate all-hands response. Executive team notified within 30 minutes. Legal counsel notified within 2 hours. Customer notification assessed within 4 hours.
+
+P2 — High: Significant degradation affecting more than 20% of customers, suspected but unconfirmed security incident, or single-region outage. Engineering on-call lead takes command. VP Engineering notified within 30 minutes. Executive team briefed within 2 hours.
+
+P3 — Medium: Performance degradation affecting a subset of customers, isolated service failure with automatic failover, or security misconfiguration discovered but no evidence of exploitation. On-call engineer handles with engineering manager awareness. Resolved within 4 hours SLA.
+
+P4 — Low: Minor service disruption affecting fewer than 10 customers, failed automated job with no customer impact, or informational security finding requiring scheduled remediation. Handled during business hours by the relevant team. No SLA.
+
+3. Roles and Responsibilities
+
+Incident Commander: The on-call senior engineer or engineering manager assumes the incident commander role automatically for P1 and P2 incidents. The IC has full authority to mobilize any engineering, security, or operations resources needed. The IC owns the timeline, communications, and final resolution decision.
+
+Technical Lead: The engineer most familiar with the affected system assumes the technical lead role. The technical lead drives the investigation and coordinates remediation work.
+
+Communications Lead: The VP of Customer Success or a designated customer success manager owns external communications including the status page, customer emails, and customer escalations. The IC communicates technical updates to the communications lead; the communications lead translates these into customer-appropriate language.
+
+Executive Sponsor: The CEO or VP Engineering is the executive sponsor for P1 incidents. The executive sponsor authorizes any extraordinary measures such as full system shutdowns, emergency communications to the board, or engagement of external forensic investigators.
+
+4. Detection and Alerting
+
+Automated alerts are configured in PagerDuty for the following conditions: error rate spike above 5% on any API endpoint for 5 consecutive minutes, p95 latency above 2 seconds for 10 consecutive minutes, database connection pool exhaustion above 80%, memory utilization above 90% for 15 consecutive minutes, failed authentication spike above 200% of baseline, and any CloudTrail event matching known attack patterns.
+
+On-call engineers receive PagerDuty alerts on their phones. The acknowledgment SLA is 15 minutes for P1/P2 and 30 minutes for P3. Unacknowledged alerts escalate to the engineering manager and then to the VP Engineering on the configured escalation schedule.
+
+Employee-reported incidents are submitted via #security-incidents in Slack or to security@meridiantech.internal. All reports are reviewed within 30 minutes during business hours and within 60 minutes outside business hours.
+
+5. Response Procedures
+
+5.1 Immediate Actions (First 15 Minutes)
+Acknowledge the alert in PagerDuty. Open an incident Slack channel named #incident-YYYY-MM-DD-DESCRIPTION. Assign roles (IC, technical lead, communications lead). Post the initial situation summary in the channel covering: what is the affected system, what are the symptoms, when did it start, and what is the current customer impact. Begin investigation.
+
+5.2 Investigation
+Document all actions and findings in the incident Slack channel in real time. Do not rely on memory. Preserve evidence: take screenshots, export log excerpts, and note exact timestamps. If a security incident, do not remediate before preserving evidence — remediation destroys forensic data. Contact the security team before making changes to affected systems.
+
+5.3 Containment
+Once the root cause is identified, implement containment before full remediation if needed to prevent further damage or data exposure. Containment options include disabling affected API endpoints, revoking compromised credentials, isolating affected instances, or blocking malicious IP ranges at the WAF layer.
+
+5.4 Remediation and Recovery
+Implement the fix. Test in staging if time permits; for P1 incidents, judgment is required on whether the urgency justifies skipping staging validation. Deploy during the incident only if the IC approves. Monitor after deployment to confirm the incident is resolved before declaring it closed.
+
+5.5 Customer Communication
+P1 and P2 incidents require a status page update within 30 minutes of detection. The initial update should acknowledge the incident and confirm investigation is in progress. Subsequent updates should be posted every 30 minutes until resolution. The post-resolution update should include the resolution time and a brief description of what occurred.
+
+For P1 incidents affecting customer data, the communications lead drafts a direct customer email for IC and executive review before sending. Customer email should be sent within 4 hours of confirming customer data impact.
+
+6. Post-Incident Review
+
+All P1 and P2 incidents require a written postmortem within 5 business days. The postmortem covers: incident timeline, root cause analysis (5 Whys method), customer impact summary, immediate remediation actions, and long-term preventive measures with owners and due dates.
+
+Postmortems are blameless. The goal is systemic improvement, not individual accountability. Postmortems are shared with the full engineering team and tracked for completion of action items.
+
+The postmortem for the February 2024 incident (database vacuum and write traffic interaction) resulted in three action items: adding write traffic circuit breakers during maintenance windows, improving the monitoring alert to detect the specific combination of conditions that caused the incident, and updating the maintenance window scheduling process to require a traffic analysis review. All three are complete.

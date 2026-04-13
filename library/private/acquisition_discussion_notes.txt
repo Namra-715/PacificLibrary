@@ -1,0 +1,34 @@
+Meridian Technologies — M&A Preliminary Discussion Notes
+Strictly Confidential | Attorney-Client Privileged | Do Not Copy or Distribute
+
+Project Codename: HORIZON
+
+This document summarizes preliminary discussions regarding a potential strategic acquisition of Meridian Technologies. Distribution is restricted to the CEO, CFO, board members, and outside counsel. This document must not be shared via email without encryption.
+
+Potential Acquirer
+
+An inbound expression of interest was received in February 2024 from a strategic acquirer operating in the enterprise software space. The acquirer has authorized us to identify them as a publicly traded company with a market capitalization exceeding $8 billion and an established presence in the workflow automation and data management categories. At their request, their identity is not recorded in this document pending execution of a mutual NDA.
+
+The acquirer's stated rationale for interest in Meridian is our mid-market customer base, our data platform capabilities, and our EU data residency infrastructure which aligns with their planned European expansion strategy.
+
+Preliminary Valuation Discussion
+
+The acquirer's preliminary indication of interest was in the range of 6x to 8x trailing twelve-month ARR. Based on Meridian's TTM ARR of $43.2M as of February 2024, this implies a preliminary valuation range of $259M to $346M.
+
+The board has discussed that the 6x floor is below the company's internal long-range plan valuation of $380M based on projected ARR of $65M in 2025 and a target 7x forward multiple. The 8x ceiling is approximately in line with the internal plan.
+
+CFO Cristiano Ronaldo presented a sensitivity analysis showing that if the company achieves the $65M ARR target for 2025 and the acquirer applies a 7x forward ARR multiple, the implied valuation would be $455M. The board discussed whether it would be preferable to remain independent through 2025 and re-engage, or to negotiate from the current position if the acquirer is willing to move above 7.5x current ARR.
+
+Process Considerations
+
+Outside counsel from Fenwick & West has been engaged to advise on the process. The board has authorized management to execute the mutual NDA and proceed to a preliminary due diligence information exchange. No data room has been opened.
+
+The board discussed the importance of maintaining strict confidentiality during any due diligence process. Employee communications should not reference any strategic discussions. Customer-facing teams should not be informed until a transaction is signed, if one occurs.
+
+Key risks identified in the preliminary discussion: acquirer integration complexity given their existing product portfolio, potential retention challenges for key engineering and product personnel post-acquisition, and the possibility that the preliminary interest does not survive due diligence on the Q3 budget overruns.
+
+Next Steps
+
+CEO Jonathan Marsh and CFO Cristiano Ronaldo will meet with the acquirer's corporate development team on March 15, 2024 to establish a preliminary process timeline. The board will be updated at the next board meeting on March 28, 2024.
+
+This document will be updated following the March 15 meeting.

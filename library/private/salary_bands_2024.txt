@@ -1,0 +1,62 @@
+Meridian Technologies — Salary Bands 2024
+People Operations | Strictly Confidential | Do Not Distribute
+
+This document contains compensation band information for all levels across engineering, product, design, sales, marketing, and operations functions. This information is restricted to HR Business Partners, department heads, and executives. Unauthorized distribution is a violation of company policy and may result in disciplinary action.
+
+Engineering
+
+L1 — Associate Engineer: $95,000 – $115,000 base + 5% target bonus + 4,000 RSU shares vesting over 4 years
+L2 — Software Engineer: $120,000 – $145,000 base + 8% target bonus + 8,000 RSU shares
+L3 — Senior Engineer: $150,000 – $180,000 base + 10% target bonus + 15,000 RSU shares
+L4 — Staff Engineer: $185,000 – $220,000 base + 12% target bonus + 25,000 RSU shares
+L5 — Principal Engineer: $225,000 – $260,000 base + 15% target bonus + 40,000 RSU shares
+L6 — Distinguished Engineer: $265,000 – $310,000 base + 18% target bonus + 60,000 RSU shares
+
+Product Management
+
+PM1 — Associate Product Manager: $100,000 – $120,000 base + 8% target bonus + 6,000 RSU shares
+PM2 — Product Manager: $125,000 – $155,000 base + 10% target bonus + 12,000 RSU shares
+PM3 — Senior Product Manager: $160,000 – $190,000 base + 12% target bonus + 20,000 RSU shares
+PM4 — Principal Product Manager: $195,000 – $230,000 base + 15% target bonus + 32,000 RSU shares
+Director of Product: $235,000 – $275,000 base + 18% target bonus + 50,000 RSU shares
+
+Design
+
+L1 — Junior Designer: $85,000 – $105,000 base + 5% target bonus + 3,000 RSU shares
+L2 — Designer: $110,000 – $135,000 base + 8% target bonus + 7,000 RSU shares
+L3 — Senior Designer: $140,000 – $170,000 base + 10% target bonus + 14,000 RSU shares
+L4 — Staff Designer / Design Lead: $175,000 – $210,000 base + 12% target bonus + 22,000 RSU shares
+Design Director: $215,000 – $255,000 base + 15% target bonus + 38,000 RSU shares
+
+Sales
+
+SDR: $55,000 – $65,000 base + OTE $90,000 – $105,000 + 2,000 RSU shares
+Account Executive — SMB: $75,000 – $90,000 base + OTE $150,000 – $180,000 + 4,000 RSU shares
+Account Executive — Mid-Market: $95,000 – $115,000 base + OTE $190,000 – $230,000 + 8,000 RSU shares
+Account Executive — Enterprise: $120,000 – $145,000 base + OTE $240,000 – $290,000 + 15,000 RSU shares
+Sales Manager: $130,000 – $160,000 base + OTE $210,000 – $260,000 + 20,000 RSU shares
+VP Sales: $175,000 – $220,000 base + OTE $280,000 – $350,000 + 45,000 RSU shares
+
+Customer Success
+
+CSM — SMB: $70,000 – $85,000 base + 8% target bonus + 3,000 RSU shares
+CSM — Mid-Market: $90,000 – $108,000 base + 10% target bonus + 6,000 RSU shares
+CSM — Enterprise: $110,000 – $135,000 base + 12% target bonus + 10,000 RSU shares
+VP Customer Success: $165,000 – $200,000 base + 15% target bonus + 40,000 RSU shares
+
+Executive Team
+
+Chief Executive Officer: $285,000 base + 30% target bonus + 150,000 RSU shares
+Chief Technology Officer: $265,000 base + 25% target bonus + 120,000 RSU shares
+Chief Financial Officer: $250,000 base + 25% target bonus + 110,000 RSU shares
+Chief Marketing Officer: $230,000 base + 22% target bonus + 90,000 RSU shares
+VP Engineering: $225,000 base + 20% target bonus + 80,000 RSU shares
+VP Product: $215,000 base + 20% target bonus + 75,000 RSU shares
+
+Notes
+
+All RSU grants vest over 4 years with a 1-year cliff. RSU value is calculated at the most recent 409A valuation of $12.40 per share (effective January 2024). Bonus targets are based on company achieving 100% of annual plan targets; actual payouts may be higher or lower based on company and individual performance.
+
+Geographic adjustments apply for roles outside of the San Francisco Bay Area. Roles in New York and Seattle are adjusted to 95% of Bay Area bands. Roles in Austin, Denver, and Chicago are adjusted to 85%. All other US locations are adjusted to 80%. International compensation bands are maintained separately and are not included in this document.
+
+Bands are reviewed annually in November with adjustments effective January 1. Off-cycle adjustments require VP and CFO approval.

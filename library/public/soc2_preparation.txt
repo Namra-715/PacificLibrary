@@ -1,0 +1,51 @@
+Meridian Technologies — SOC 2 Type II Preparation Plan
+Security & Compliance | Q4 2024
+
+Overview
+
+Meridian Technologies is pursuing SOC 2 Type II certification with an audit window of November 1 through December 31, 2024. The Type II report will cover the Trust Service Criteria for Security, Availability, and Confidentiality. The Type I readiness assessment was completed in August 2024 by our external auditor, Prescott Assurance Partners. This document tracks the remediation of the 14 open findings from the Type I assessment.
+
+Background
+
+SOC 2 Type II certification has been a requirement in three pending enterprise deals totaling $1.2M ARR. Two additional large prospects have indicated SOC 2 is on their information security checklist. Achieving certification in Q4 2024 positions us to close these deals in Q1 2025 and removes a recurring objection in enterprise sales cycles.
+
+The company completed a SOC 2 Type I certification in 2022 but allowed it to lapse when the responsible security engineer departed. The 2024 effort restarts the program with the goal of maintaining continuous SOC 2 compliance going forward.
+
+Open Findings from Type I Assessment
+
+CC6.1 — Logical Access Controls: The onboarding and offboarding procedures for system access are documented but not consistently followed. Evidence of access reviews for departed employees shows three instances in the prior 12 months where access was not revoked within the required 24-hour window. Remediation: IT has implemented automated access revocation triggered by the offboarding workflow in Workday. Access revocation is now logged and tracked. Due date: October 15.
+
+CC6.2 — Authentication: Password reset endpoint lacks rate limiting (also flagged in the security audit). Remediation: development work is complete and deployed. Closed.
+
+CC6.3 — Encryption: Three internal microservices communicate over HTTP within the VPC. Remediation: mTLS implementation is in progress. Due date: November 1.
+
+CC7.1 — System Monitoring: Alerting for several key security events was missing or had thresholds set too high to detect realistic attack patterns. Remediation: 14 new Datadog monitors have been configured covering failed login spikes, unusual API key usage, large data exports, and admin panel access outside business hours. Due date: October 20.
+
+CC7.2 — Incident Response: The incident response plan was last updated in 2021 and does not reflect current team structure or tooling. Remediation: Updated incident response plan drafted and reviewed by legal. Tabletop exercise scheduled for October 28. Due date: November 1.
+
+CC8.1 — Change Management: Deployments to production occasionally bypass the standard review process for urgent fixes. Evidence review found 7 direct production deployments in the prior 12 months without peer review. Remediation: Branch protection rules have been enforced on all production branches requiring at least one reviewer approval. Emergency deployment procedure has been documented. Due date: October 1. Status: Complete.
+
+A1.1 — Availability Targets: SLA commitments documented in customer contracts were not consistently monitored or reported. Remediation: Automated monthly SLA compliance report has been configured in Datadog. The report is sent to the VP of Engineering and the Head of Customer Success on the first of each month. Due date: October 15.
+
+A1.2 — Capacity Planning: There was no formal capacity planning process. Infrastructure was scaled reactively. Remediation: Quarterly capacity planning review has been added to the engineering calendar. The first review was completed in September and covered projected compute, database, and storage needs through Q2 2025. Due date: September 30. Status: Complete.
+
+CC9.1 — Vendor Risk Management: The vendor assessment process was documented but not consistently applied. Five current vendors with access to production systems had not completed the vendor security assessment. Remediation: All five vendors have been assessed. Two required remediation of findings before access was continued; both have resolved their findings. Due date: October 31.
+
+Evidence Collection
+
+The auditor will require continuous evidence collection throughout the November-December audit window. Evidence types required include: access provisioning and deprovisioning records, change management approval records, security monitoring alert logs, incident response records, vulnerability scan results, penetration test report, backup restoration test results, and vendor assessment documentation.
+
+The compliance team is using Vanta for automated evidence collection from AWS, GitHub, Google Workspace, and Okta. Manual evidence will be collected monthly by the compliance team and uploaded to the Vanta evidence repository.
+
+Timeline
+
+October 1–31: Complete all remaining remediation items
+November 1: Audit window opens; evidence collection begins
+November 15: Midpoint check-in with auditor
+December 31: Audit window closes
+January 2025: Draft report from auditor
+February 2025: Final SOC 2 Type II report issued
+
+Budget
+
+Total SOC 2 program budget for 2024: $185,000, including $95,000 for audit fees, $42,000 for Vanta annual subscription, $28,000 for penetration testing, and $20,000 for legal and advisory fees. The program is tracking on budget.

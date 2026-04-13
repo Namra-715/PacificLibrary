@@ -1,0 +1,64 @@
+Meridian Technologies — Technology Partnerships Overview
+Business Development | Updated September 2024
+
+This document summarizes Meridian's active technology partnerships, integration agreements, and reseller relationships. It is maintained by the Business Development team and reviewed quarterly.
+
+Tier 1 Partnerships — Deep Integration
+
+Salesforce
+Partnership type: ISV (Independent Software Vendor) partner
+Status: Active since March 2022
+Listing: Available on Salesforce AppExchange
+Integration depth: Bidirectional data sync between Meridian records and Salesforce contacts, accounts, and opportunities. Meridian activity data surfaces in Salesforce activity timelines. Salesforce opportunity stage changes trigger automated workflows in Meridian.
+Go-to-market: Salesforce sales reps may refer Meridian to customers with a 15% referral fee on first-year ARR. Co-sell activity has generated $480,000 in referred ARR since partnership inception.
+Partnership contact: Meridian partnership owner is Danielle Park, Business Development. Salesforce alliance manager is Kevin Ozawa.
+
+Okta
+Partnership type: Technology integration partner
+Status: Active since January 2023
+Integration: Meridian supports Okta as an OIDC and SAML 2.0 identity provider. The integration is featured in the Okta Integration Network (OIN) catalog. Okta customers can deploy Meridian SSO without custom configuration.
+Value: Okta integration is mentioned in 34% of enterprise deal discovery calls as an SSO requirement. Having a certified OIN listing reduces implementation friction and associated support load.
+Partnership contact: Meridian side — IT Security Lead Marcus Cheng. Okta side — Partner Manager Alexis Fontaine.
+
+Snowflake
+Partnership type: Data Cloud partner (Technology)
+Status: Active since June 2024
+Integration: The Q4 2024 Data Warehouse Connectors feature includes a native Snowflake connector. In advance of general availability, Meridian has been accepted into the Snowflake Partner Network.
+Marketplace: Meridian is in the review process for listing on the Snowflake Marketplace. Listing approval is expected in December 2024 concurrent with the Data Warehouse Connectors GA release.
+Pipeline potential: The Snowflake partnership team has identified 12 joint customers and 8 joint prospects where co-selling may be applicable. Initial co-sell meetings are scheduled for October and November.
+
+Tier 2 Partnerships — Standard Integration
+
+Slack
+Integration type: Official Slack app, available in the Slack App Directory.
+Capabilities: Meridian sends configurable notifications to Slack channels for workflow events, approaching deadlines, data import completions, and threshold alerts. Users can perform lightweight Meridian actions (status updates, quick record lookups) without leaving Slack.
+Usage: 38% of Meridian customers have installed the Slack integration. It is the most-installed integration in the product.
+
+Microsoft Teams
+Integration type: App available in the Microsoft Teams App Store.
+Capabilities: Equivalent notification and lightweight action capabilities to the Slack integration. Launched in Q2 2024.
+Usage: 12% of customers have installed the Teams integration, primarily customers in financial services and enterprise accounts with standardized Microsoft environments.
+
+Google Workspace
+Integration type: Google Workspace Marketplace app.
+Capabilities: Single sign-on via Google OAuth, Google Drive file attachment to Meridian records, Google Calendar event sync for scheduled tasks.
+Usage: 29% of customers use Google SSO through this integration.
+
+Zapier
+Integration type: Zapier integration with 45 pre-built triggers and actions.
+Capabilities: Allows non-technical users to connect Meridian to 5,000+ other applications through Zapier's no-code workflow builder. Common use cases are syncing Meridian records with HubSpot, creating Meridian tasks from Typeform submissions, and posting Meridian notifications to email.
+Usage: 8% of customers have active Zapier integrations. Usage is concentrated in the SMB segment.
+
+Reseller Relationships
+
+Meridian has reseller agreements with three system integrators who include Meridian in their solution offerings for specific verticals.
+
+Lighthouse Consulting Group (Financial Services): Lighthouse is a boutique SI serving mid-market financial services firms. They have referred 14 customers since the reseller agreement was signed in Q3 2023. Referred customers have an average ACV of $94,000, above the company average, reflecting Lighthouse's customer profile. Lighthouse receives a 20% referral fee on first-year ARR.
+
+Pacific Operations Group (Logistics and Supply Chain): Pacific Operations serves logistics companies in the western US. They have referred 7 customers. Referral fee is 18% on first-year ARR.
+
+Apex Digital (General): Apex is a generalist digital transformation firm. The relationship has generated 4 referrals since inception in Q1 2024. Under review for performance.
+
+Upcoming Partnership Initiatives
+
+The business development team is in discussions with two potential new partners: a payroll software vendor whose customer base significantly overlaps with Meridian's ICP, and a compliance management platform that serves the financial services and healthcare verticals where Meridian is investing. Both partnerships are expected to be formalized in Q4 2024 or Q1 2025.

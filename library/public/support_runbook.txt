@@ -1,0 +1,59 @@
+Meridian Technologies — Customer Support Runbook
+Support Engineering Team | Version 2.4 | Updated August 2024
+
+This runbook provides procedures for diagnosing and resolving the most common customer-reported issues. It is intended for use by Tier 1 and Tier 2 support engineers. Issues not covered here should be escalated to Tier 3 support or the on-call engineering rotation as appropriate.
+
+Section 1: Authentication and Login Issues
+
+1.1 User Cannot Log In — Password Reset
+Verify the user's account exists and is active in the admin panel at admin.meridiantech.internal. If the account is active but the user cannot log in, trigger a password reset email from the admin panel. If the user reports not receiving the reset email, check the email delivery logs in Postmark. Common causes of non-delivery are spam filters, incorrect email address on file, and email domain blocklisting.
+
+If MFA is enabled and the user has lost access to their authenticator app, MFA reset must be initiated by the account's designated admin user. Support cannot bypass MFA on behalf of users without account admin authorization. If the account admin is also locked out, escalate to Tier 3 with the ticket marked as high priority.
+
+1.2 SSO Login Failures
+If a customer reports SSO login failures, first check the SSO configuration in the admin panel to verify the Identity Provider metadata is current. SAML certificates expire and must be refreshed periodically; this is the most common cause of sudden SSO failures after a period of normal operation. If the certificate has expired, the customer's IT admin must upload the new certificate from their IdP.
+
+For OIDC customers, verify the client ID and secret are still valid. If the customer recently rotated their secrets in their IdP, the new credentials must be updated in Meridian's SSO configuration.
+
+Section 2: Data Import Issues
+
+2.1 Import Job Stuck in Processing
+If a customer reports an import job that has been in a "processing" state for more than 30 minutes, check the job status in the background job dashboard at internal.meridiantech.internal/jobs. Look for error messages in the job's log output. Common causes are malformed CSV files, records exceeding column length limits, and temporary database connection errors.
+
+If the job failed silently without a visible error, check the application error logs in Datadog using the query: service:import-worker status:error. Filter by the customer's account ID (visible in the admin panel) to narrow results.
+
+2.2 Import Completes but Records Are Missing
+If the import reports success but the customer reports fewer records than expected, check the import summary report attached to the completed job. The summary reports the number of records processed, records imported, records skipped (due to validation errors), and records deduplicated. Share the summary with the customer to identify which records were skipped and why.
+
+Common reasons for skipped records are duplicate values in unique-constraint fields, values exceeding maximum field lengths, and invalid date formats. The expected date format is ISO 8601 (YYYY-MM-DD). The US format (MM/DD/YYYY) is not accepted without the date format override parameter.
+
+Section 3: Performance Issues
+
+3.1 Dashboard Loading Slowly
+If a customer reports slow dashboard loading, first check the platform status page at status.meridiantech.com to rule out a broader incident. If the platform is healthy, check whether the issue is isolated to a specific dashboard or affects all dashboards for the customer.
+
+For specific dashboards, the most common cause is a widget with an unoptimized data query. Check the query performance logs by searching Datadog for the customer's account ID with the query: service:dashboard-api duration:>5000. If slow queries are found, note the widget IDs and escalate to Tier 3 for query optimization.
+
+For account-wide slow performance, check the account's data volume. Accounts with more than 5 million records in their primary object type may experience degraded performance on certain query types. These accounts should be flagged for the infrastructure team to evaluate index additions.
+
+3.2 API Rate Limit Errors
+Customers receiving 429 rate limit errors should be directed to review their API usage against the rate limits documented in the API reference. Rate limits are: 1,000 requests per minute for API keys on the Professional plan, 5,000 requests per minute for Enterprise plan keys.
+
+If a customer legitimately needs a higher rate limit, escalate to their account manager to discuss a custom rate limit arrangement. Custom rate limits above 10,000 RPM require VP Engineering approval.
+
+Section 4: Billing and Subscription Issues
+
+4.1 Payment Failure
+If a customer's subscription payment fails, the billing system sends an automatic notification to the billing contact on file. A three-day grace period applies before access is restricted. If a customer contacts support about payment failure, direct them to update their payment method in the billing portal at billing.meridiantech.com. Support staff cannot see or modify payment card details.
+
+If the payment method is valid but charges are still failing, check the Stripe dashboard for decline codes. The most common decline codes are insufficient_funds, do_not_honor (often a fraud hold), and card_velocity_exceeded. For corporate cards with do_not_honor declines, the customer's finance team may need to add Meridian to their card's approved vendor list.
+
+4.2 Incorrect Invoice
+If a customer disputes an invoice, escalate to the finance team at billing@meridiantech.internal with the invoice number, the customer's account ID, and a description of the discrepancy. Do not promise credits or adjustments without finance team approval. Finance will investigate and respond within two business days.
+
+Section 5: Escalation Matrix
+
+Tier 1 → Tier 2: Issues not resolved within 1 hour using this runbook.
+Tier 2 → Tier 3: Issues requiring code investigation, database queries, or infrastructure changes.
+Tier 3 → On-call Engineering: Production incidents, data corruption, or security concerns.
+Any tier → Security Team: Suspected security issues, unauthorized access attempts, or data exposure.

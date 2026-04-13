@@ -1,0 +1,46 @@
+Meridian Technologies — Remote Work Policy
+Effective January 1, 2024 | People Operations
+
+Overview
+
+Meridian Technologies operates as a hybrid-first company. This policy defines expectations for remote work eligibility, in-office attendance, equipment, and conduct. All employees are expected to read and acknowledge this policy annually. Questions should be directed to the People Operations team at people@meridiantech.internal.
+
+Hybrid Work Model
+
+Full-time employees may work remotely up to three days per week. The remaining two days are expected to be spent at the employee's designated office location. Teams are encouraged to coordinate their in-office days to maximize collaboration. Each team lead is responsible for communicating their team's expected in-office schedule at the start of each quarter.
+
+Employees in roles designated as fully remote at time of hire are exempt from the two-day in-office requirement but are expected to attend company-wide in-person events, including the annual all-hands and quarterly department offsites.
+
+Eligibility
+
+Remote work eligibility is determined at the role level, not the individual level, and is documented in each job description. Roles requiring physical presence, such as facilities, IT hardware support, and reception, are not eligible for remote work arrangements. Employees in their first 90 days of employment are expected to work in-office four days per week to support onboarding and relationship building.
+
+Performance or conduct issues may result in temporary or permanent changes to an employee's remote work arrangement at the discretion of the employee's manager and People Operations.
+
+Home Office Requirements
+
+Employees working remotely are responsible for maintaining a workspace that is private, free from distractions during working hours, and equipped with reliable internet connectivity of at least 25 Mbps download and 10 Mbps upload. Meridian provides a one-time home office stipend of $800 for full-time employees who have completed their 90-day probationary period.
+
+The stipend can be used for a desk, chair, monitor, keyboard, mouse, or other equipment that directly supports productivity. Receipts must be submitted through the expense system within 60 days of purchase. The stipend is not available for internet service, mobile phone plans, or general household expenses.
+
+Company Equipment
+
+All employees are issued a laptop and required peripherals on their first day. Employees must not use personal devices to access company systems except through the approved VPN and browser-based tools explicitly listed on the IT approved tools page. Lost or stolen equipment must be reported to IT within four hours of discovery. Employees are responsible for the replacement cost of equipment damaged through negligence.
+
+Data Security and Privacy
+
+When working remotely, employees must use the company VPN at all times when accessing internal systems. Public Wi-Fi networks, including coffee shops, airports, and hotels, must never be used without an active VPN connection. Employees must lock their screen when stepping away from their computer and must not leave company devices unattended in public spaces.
+
+Video calls containing sensitive information, including customer data, financial information, or personnel matters, must not be conducted in public spaces where others could overhear or see the screen.
+
+Expenses and Reimbursement
+
+Meridian does not reimburse for home internet costs as a general policy. Travel to the office from an employee's home location is not reimbursable except for employees designated as fully remote who are requested to travel to an office. In those cases, standard travel and accommodation expenses apply under the company travel policy.
+
+Policy Violations
+
+Violations of this policy, including failure to meet in-office attendance requirements without prior approval, using personal devices to access restricted systems, or failure to maintain data security standards while working remotely, may result in disciplinary action up to and including termination.
+
+Amendments
+
+This policy is reviewed annually by People Operations and the Legal team. Significant changes will be communicated to all employees with at least 30 days notice. Minor clarifications may be made without advance notice and will be reflected in the version history maintained on the company intranet.

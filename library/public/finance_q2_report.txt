@@ -1,0 +1,59 @@
+Meridian Technologies — Financial Report Q2 2024
+Finance Team | For Internal Distribution
+
+Executive Summary
+
+Q2 2024 revenue was $11.4M, 2% above the $11.2M plan. Gross margin improved to 73.1%. Net operating loss was $1.4M, the lowest quarterly operating loss in the company's history and ahead of the $1.8M plan. The improvement reflects the continued benefit of cloud cost optimization and moderating headcount growth as the hiring freeze on non-critical roles remains in place.
+
+Revenue Breakdown
+
+Subscription revenue: $10.5M (92% of total)
+Professional services: $680,000 (6%)
+One-time setup fees: $220,000 (2%)
+
+New ARR added in Q2: $4.2M
+Expansion ARR: $1.1M
+Churned ARR: $380,000
+Net new ARR: $4.92M
+Total ARR at end of Q2: $47.0M
+
+The $47M ARR milestone was celebrated by the executive team as it puts the company on a clear trajectory toward the $60M ARR threshold that management has internally identified as the target for initiating a Series C fundraising process.
+
+Gross Margin Analysis
+
+Gross margin of 73.1% is the highest in company history. The primary drivers of margin improvement are the 19% reduction in AWS spend from the cost optimization program, the leverage on customer support headcount as revenue grows without proportional support ticket volume growth, and the renegotiation of two third-party software contracts completed in Q1.
+
+Infrastructure cost per dollar of ARR decreased from $0.038 in Q2 2023 to $0.030 in Q2 2024. The target for end of 2024 is $0.027, which requires continued efficiency gains from the data platform team's infrastructure work and the ClickHouse migration reducing Redshift costs.
+
+Operating Expenses
+
+Sales and marketing: $5.1M (45% of revenue)
+Research and development: $4.0M (35% of revenue)
+General and administrative: $1.6M (14% of revenue)
+Total operating expenses: $10.7M
+
+R&D expense increase of $200,000 versus Q1 reflects the three additional data platform engineers hired in Q2. The hiring freeze has been applied selectively: all engineering hires with committed start dates have proceeded, but backfill of the one departed senior engineer and three open non-engineering roles have been paused pending the Q3 financial review.
+
+Sales and marketing efficiency improved materially. Marketing sourced 38% of new ARR in Q2, up from 29% in Q1, driven by the improvements to the free trial conversion funnel described in the product team's Q2 report.
+
+Balance Sheet and Cash
+
+Cash and cash equivalents at June 30, 2024: $27.0M
+Net cash used in operations in Q2: $1.4M
+Projected cash runway: 19 months
+
+The decrease in projected runway from 23 months to 19 months is due to the planned increases in sales and marketing investment in H2 2024 (MeridianConnect event, podcast launch, ABM program ramp). The finance team has modeled three scenarios for H2 cash consumption ranging from $5.8M (conservative) to $8.2M (aggressive growth) with the base case at $6.6M.
+
+The revolving credit facility renewal with SVB was completed in July 2024. The facility was maintained at $5M with the same terms. The bank cited Meridian's improving gross margin and NRR as positive factors in the renewal decision.
+
+Deferred Revenue
+
+Deferred revenue at June 30 was $8.4M, up from $7.1M at March 31. The increase reflects the multi-year contract mix increasing in Q2 — cash collected upfront for multi-year contracts is recognized as revenue ratably over the contract period, creating deferred revenue.
+
+H2 Outlook
+
+H2 2024 revenue plan is $24.8M ($12.1M in Q3, $12.7M in Q4). The company expects to reach profitability in Q4 2024 with the revenue growth outpacing operating expense growth. Full-year 2024 plan is $47.8M in revenue with a full-year net operating loss of $4.8M.
+
+Key risks to H2 plan: enterprise deal slippage from the three large Q3 pipeline deals, potential increase in churn if the macroeconomic environment deteriorates, and unplanned engineering costs associated with the SOC 2 Type II certification work.
+
+The finance team will present updated 2025 projections to the board at the September meeting, including scenarios for Series C fundraising timing.

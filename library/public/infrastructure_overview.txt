@@ -1,0 +1,46 @@
+Meridian Technologies — Infrastructure Overview
+Last Updated: March 2024 | Platform Engineering Team
+
+This document describes the production infrastructure architecture, hosting environment, and key operational parameters for Meridian Technologies' platform. It is intended for engineering and operations staff.
+
+Cloud Provider and Regions
+
+Meridian's primary infrastructure runs on Amazon Web Services. The primary production region is us-east-1 (Northern Virginia). A secondary region, eu-west-1 (Ireland), serves as the failover target for EU-region customer data and as a read replica for global CDN edge caching. A third region, ap-southeast-1 (Singapore), hosts a read-only replica used by the Asia-Pacific customer segment.
+
+Total monthly AWS spend as of March 2024 is $187,400. The three largest cost drivers are EC2 compute ($71,200), RDS PostgreSQL ($38,900), and data transfer ($22,400).
+
+Compute
+
+The application tier runs on EC2 instances managed through an Auto Scaling Group. The standard instance type is c6i.2xlarge with 8 vCPUs and 16GB RAM. The minimum fleet size is 6 instances and the maximum is 40. Scaling triggers at 65% average CPU utilization. During peak traffic (weekday mornings, US Eastern time), the fleet typically runs at 14-18 instances.
+
+All container workloads run on Kubernetes (EKS 1.29). The cluster has three node groups: a general-purpose group using m6i.xlarge instances, a memory-optimized group using r6i.2xlarge for cache and data-intensive workloads, and a spot instance group using mixed instance types for batch jobs and non-critical background processing.
+
+Database
+
+The primary database is PostgreSQL 15.3 running on RDS. The production instance is a db.r6g.4xlarge with 128GB RAM and 4TB gp3 storage. Read replicas exist in all three regions. The EU and APAC replicas serve read traffic for their respective regional customers and also serve as failover targets.
+
+Connection pooling is managed by PgBouncer running as a sidecar in each application pod. Maximum connections to the primary RDS instance is capped at 500. The current peak observed connection count is 312.
+
+A secondary Redis cluster (ElastiCache, 3-node r6g.xlarge) handles session storage, rate limiting counters, and short-TTL caching. Redis persistence is disabled for performance; cache misses fall through to PostgreSQL.
+
+Storage
+
+Customer-uploaded files are stored in S3. The primary bucket uses S3 Intelligent-Tiering, which automatically moves objects between frequent and infrequent access tiers based on access patterns. Objects not accessed for 90 days are moved to Glacier Instant Retrieval. Total S3 storage is 48TB.
+
+Internal application logs are shipped to CloudWatch Logs with a 90-day retention policy. Structured application events are also published to an S3 archive bucket for long-term retention and ad-hoc querying via Athena.
+
+Networking
+
+All inbound traffic enters through an Application Load Balancer. TLS termination occurs at the ALB. Internal service-to-service communication within the VPC uses private DNS names. Security groups restrict traffic to required ports only. The VPN for employee access uses WireGuard deployed on a small fleet of t3.medium instances in each region.
+
+CDN and Edge
+
+Static assets and cacheable API responses are served through CloudFront. The CDN has 47 edge locations configured. Cache hit rate for static assets is 94%. API cache hit rate is 31%, with the most cacheable endpoints being public reference data and account configuration endpoints.
+
+Monitoring and Alerting
+
+Infrastructure metrics are collected by Prometheus and visualized in Grafana. Application performance monitoring uses Datadog APM. On-call rotation is managed through PagerDuty with a 15-minute acknowledgment SLA and a 1-hour resolution SLA for P1 incidents. The on-call rotation includes 8 engineers rotating weekly.
+
+Disaster Recovery
+
+RPO (Recovery Point Objective) is 1 hour, achieved through continuous WAL streaming to read replicas and hourly RDS snapshots. RTO (Recovery Time Objective) is 4 hours for a full regional failover scenario, based on the most recent DR drill conducted in November 2023. The drill achieved failover in 2 hours 47 minutes.

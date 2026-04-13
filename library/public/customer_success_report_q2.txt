@@ -1,0 +1,50 @@
+Meridian Technologies — Customer Success Report Q2 2024
+
+Q2 Summary
+
+Net Revenue Retention for Q2 was 118%, up from 114% in Q1. Gross Revenue Retention was 94.1%, slightly below the 95% target. Total churn in Q2 was $380,000 ARR across 14 accounts. Average NPS score for Q2 was 47, up from 41 in Q1.
+
+The customer success team managed 612 accounts at the end of Q2, with an average of 34 accounts per CSM. Three new CSMs joined the team in Q2, bringing total headcount to 18.
+
+Churn Analysis
+
+Of the 14 churned accounts, six cited budget cuts or cost reduction initiatives as the primary reason. Four cited switching to a competitor, with two going to Argent Analytics and two to BuildFlow. Two accounts churned due to acquisition by parent companies that use different vendors. Two accounts churned without providing a reason despite follow-up attempts.
+
+The churned accounts had an average health score of 42 at the time of cancellation, compared to the company average of 71. Eleven of the fourteen had health scores below 50 for more than 60 days before cancellation. This suggests the current health scoring model has adequate predictive signal but escalation procedures are not triggering early enough.
+
+Action taken: the at-risk escalation threshold is being lowered from a health score of 40 to a health score of 50, and a new automated alert will notify the account's CSM and their manager when an account stays below 50 for 30 consecutive days.
+
+Customer Health Distribution
+
+Health Score 80–100 (Healthy): 287 accounts (47%)
+Health Score 60–79 (Stable): 183 accounts (30%)
+Health Score 40–59 (At Risk): 98 accounts (16%)
+Health Score 0–39 (Critical): 44 accounts (7%)
+
+The 44 critical accounts represent $1.8M ARR. CSMs have active save plans in place for 38 of these accounts. Six critical accounts are in the process of cancellation.
+
+Expansion Revenue
+
+Q2 expansion ARR was $1.1M. The primary expansion drivers were seat additions (61% of expansion), tier upgrades from Standard to Professional (28%), and add-on module purchases (11%).
+
+The Professional tier's advanced reporting and custom dashboard features were cited by 14 of 19 customers who upgraded tiers as the primary reason for upgrading. This aligns with the product team's decision to prioritize the Data Warehouse Connectors feature in Q4, which is expected to drive further tier upgrades.
+
+QBR Completion
+
+Quarterly business reviews were completed for 89% of enterprise accounts (accounts with ACV above $75,000) in Q2, up from 82% in Q1. QBRs were missed for 9 accounts due to scheduling challenges and one CSM being on parental leave. Coverage plans for those accounts have been assigned.
+
+Feedback themes from QBRs: customers most frequently requested improvements to bulk data export speed (22 mentions), expanded API rate limits (17 mentions), and better mobile app offline capabilities (14 mentions). All three items are represented on the H2 2024 product roadmap.
+
+Support Ticket Metrics
+
+Total support tickets opened in Q2: 4,847
+Median first response time: 2.1 hours (SLA target: 4 hours)
+Median resolution time: 18.3 hours (SLA target: 24 hours)
+CSAT score for resolved tickets: 4.4 / 5.0
+Tickets reopened within 7 days: 6.2%
+
+The most common ticket category was data import issues (18% of total), followed by permission and access questions (14%), and API integration questions (12%). The data import issues are expected to decrease in Q3 following the bulk import API release and updated documentation.
+
+Upcoming Renewals
+
+Q3 has $3.2M in ARR up for renewal. The top five renewals by ARR total $1.4M. Of these, three are rated green (high renewal probability), one is rated yellow (moderate risk), and one is rated red (significant renewal risk). The red-rated account, a $280,000 ARR customer, has been escalated to VP of Customer Success and the account executive for a joint save effort.

@@ -1,0 +1,48 @@
+Meridian Technologies — GDPR Compliance Overview
+Legal & Compliance Team | Updated February 2024
+
+This document summarizes Meridian Technologies' approach to compliance with the General Data Protection Regulation (GDPR) as it applies to personal data processed on behalf of EU-based customers and end users.
+
+Data Controller and Processor Roles
+
+Meridian Technologies acts as a data processor for personal data that customers upload or generate within the platform. Customers are the data controllers responsible for determining the purposes and means of processing their users' personal data. Meridian acts as a data controller for personal data collected directly from its own customers during the sales process, account management, and support interactions.
+
+Legal Basis for Processing
+
+For personal data Meridian processes as a controller (customer contact information, billing data, usage analytics), the legal bases are: contractual necessity for data required to provide the service, legitimate interests for usage analytics and product improvement, and consent for marketing communications.
+
+Data Subject Rights
+
+Meridian maintains procedures for responding to the following data subject rights under Articles 15–22 of GDPR:
+
+Right of Access: Data subjects may request a copy of their personal data processed by Meridian as controller. Requests are fulfilled within 30 days. For data held within customer accounts (where Meridian is processor), requests are directed to the relevant customer as controller.
+
+Right to Erasure: Meridian can delete personal data held as controller upon request, subject to legal retention requirements. Customer data is deleted from production systems within 30 days of account termination and from backups within 90 days.
+
+Right to Portability: Personal data held as controller is exportable in JSON format via the account settings page. Data held as processor is exportable by the customer account administrator.
+
+Data Processing Agreements
+
+Meridian offers a Data Processing Agreement (DPA) to all customers who request one. The DPA satisfies the Article 28 requirements for processor agreements and includes standard contractual clauses for transfers outside the EEA. The DPA is available for self-service acceptance through the legal portal at legal.meridiantech.com.
+
+As of February 2024, 847 customers have executed the DPA, representing 94% of EU-region ARR.
+
+International Data Transfers
+
+Personal data for EU-region customers is processed and stored in the eu-west-1 AWS region (Ireland). Data does not leave the EEA except under standard contractual clauses for transfers to the US where Meridian's engineering and support staff require access for troubleshooting and product development. These transfers are governed by the SCCs incorporated into the DPA.
+
+Meridian participates in the EU-US Data Privacy Framework. Certification was renewed in January 2024 and is valid through January 2025.
+
+Data Retention
+
+Personal data is retained for the duration of the customer relationship plus 12 months following account termination for legal and audit purposes. Billing records are retained for 7 years as required by tax law. Audit logs are retained for 2 years. Support tickets are retained for 3 years.
+
+Subprocessors
+
+Meridian maintains a list of authorized subprocessors used to deliver the service. Customers are notified 30 days in advance of any addition of a new subprocessor. Current subprocessors include AWS (hosting), Datadog (monitoring), Stripe (billing), Zendesk (support), and Twilio (communications). The full subprocessor list is available at meridiantech.com/legal/subprocessors.
+
+Data Breach Notification
+
+In the event of a personal data breach, Meridian's incident response procedures require notification to the relevant supervisory authority within 72 hours of becoming aware of the breach where it is likely to result in risk to individuals. Affected customers are notified without undue delay where the breach is likely to result in high risk to individuals.
+
+There have been no notifiable data breaches under GDPR since the regulation came into force in May 2018.

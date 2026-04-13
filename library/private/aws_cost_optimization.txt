@@ -1,0 +1,44 @@
+Meridian Technologies — AWS Cost Optimization Initiative
+Platform Engineering | Finance | Q1–Q2 2024
+
+Background
+
+Following the Q3 2023 budget review, the Finance and Engineering teams initiated a structured AWS cost optimization program targeting a 20% reduction in monthly cloud spend over two quarters. Monthly AWS spend had grown from $112,000 in January 2023 to $201,000 in October 2023, a 79% increase driven by a combination of customer growth, infrastructure scaling for the EU region launch, and unmanaged resource sprawl.
+
+The optimization program ran from November 2023 through April 2024. This document summarizes the actions taken and results achieved.
+
+Reserved Instance and Savings Plan Purchases
+
+Analysis of EC2 usage patterns over the trailing 12 months identified a stable baseline of compute that was being purchased at on-demand pricing. In November 2023, the team purchased a mix of 1-year and 3-year Compute Savings Plans covering 68% of baseline EC2 spend. This single action reduced the effective hourly rate on covered instances by an average of 38% compared to on-demand pricing.
+
+Similar analysis was applied to RDS. Three Reserved Instances for the primary and secondary RDS clusters were purchased in December 2023 on a 1-year no-upfront term, reducing RDS costs by 31% for covered instance hours.
+
+Combined annual savings from Reserved Instances and Savings Plans: approximately $487,000.
+
+Right-Sizing
+
+An audit of EC2 instance types across all environments identified 34 instances that were consistently running below 15% CPU and 20% memory utilization over a 60-day observation period. These instances were downsized by one instance family size, resulting in monthly savings of $8,400.
+
+Three RDS read replicas in non-production environments were identified as oversized. Downsizing from db.r6g.2xlarge to db.r6g.xlarge saved $2,100 per month.
+
+Idle and Orphaned Resources
+
+The audit found 47 unattached EBS volumes totaling 12TB that had been orphaned when EC2 instances were terminated. These were deleted after a 30-day grace period with snapshot backups retained for 90 days. Monthly savings: $1,850.
+
+Eleven unused Elastic IPs were identified and released. Twelve old AMI snapshots with no associated instances and no reference in the launch template history were deleted after review. Combined: $320/month.
+
+Data Transfer Optimization
+
+Data transfer costs were the third largest AWS cost category. Analysis showed that 31% of inter-region data transfer costs were from non-essential cross-region replication of log data. Log shipping was reconfigured to use CloudWatch Logs subscriptions within each region rather than cross-region S3 replication, reducing inter-region transfer by $4,200/month.
+
+CloudFront cache settings were reviewed and the default TTL for static assets was increased from 24 hours to 7 days. Cache hit rate for static assets increased from 87% to 94%, reducing origin requests and associated data transfer costs by $1,600/month.
+
+S3 Lifecycle Policies
+
+New S3 lifecycle policies were applied to four buckets that lacked them. Objects in the application logs bucket are now transitioned to S3 Glacier Instant Retrieval after 60 days and deleted after 365 days. Objects in the user upload staging bucket are deleted if not moved to permanent storage within 7 days. Combined monthly savings: $3,100.
+
+Results
+
+Monthly AWS spend as of April 2024: $162,800, down from $201,000 in October 2023, a reduction of 19%. This is within 1% of the 20% target. Total annualized savings from the program are estimated at $578,000.
+
+The program revealed the need for ongoing cost governance processes. Going forward, a weekly cost anomaly report will be sent to the VP of Engineering and the Director of Finance. Any single-week increase in service costs exceeding 10% above the 4-week rolling average will trigger an automatic review.

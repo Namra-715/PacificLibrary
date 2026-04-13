@@ -1,0 +1,47 @@
+Meridian Technologies — Engineering Update Q3 2024
+
+Q3 Overview
+
+Q3 2024 was the most productive quarter in engineering history by story points delivered. The team shipped the AI-assisted search feature, the audit log API, mobile offline mode expansion, and completed the Kafka pipeline production hardening. Total headcount at end of Q3 is 52, including five new hires who joined in July and August.
+
+AI-Assisted Search
+
+The semantic search feature shipped to all customers on August 12th. The rollout used a 10% / 25% / 50% / 100% staged deployment over three weeks with no rollback events. The new search backend processes queries using sentence-transformer embeddings stored in a pgvector extension on a dedicated read replica. Median search latency is 180ms end-to-end, compared to 95ms for the prior keyword search. The increase in latency was accepted by the product team given the significantly improved result relevance.
+
+A/B test results from the staged rollout show that users who received the new search experience clicked a search result on the first attempt 74% of the time, compared to 51% for the keyword search baseline. Users ran 31% fewer repeat searches after receiving unsatisfactory results, indicating the semantic results are more relevant.
+
+The AI summary card at the top of high-confidence results is being served for 38% of queries. User feedback collected via the in-product thumbs up/down mechanism shows an 81% positive rating on summary cards.
+
+Audit Log API
+
+The Audit Log API went into general availability on September 5th. The API exposes a paginated endpoint supporting filtering by event type, user, resource ID, and date range. The endpoint is rate limited at 100 requests per minute per API key. Three enterprise customers had expressed interest in the feature pre-launch and all three completed their integrations within the first two weeks.
+
+The audit log retention extension from 90 days to 2 years for Enterprise plan customers was completed as part of this release. Data migration for existing Enterprise customers was completed in a background job running over four days with no customer-visible impact.
+
+Mobile Offline Mode Expansion
+
+Offline support for the task manager and project timeline views launched on iOS on September 18th and on Android on October 1st (post-quarter). The iOS release required a significant refactor of the local database layer to support the more complex data relationships in the task manager compared to the document viewer. The sync conflict resolution UI was user-tested with 12 participants in August; all 12 successfully resolved a simulated sync conflict without assistance.
+
+Infrastructure and Reliability
+
+Q3 uptime was 99.97%, exceeding the 99.95% target for the first time. One incident crossed the 15-minute SLO threshold: a 19-minute degradation on August 7th caused by a memory leak in the new search service that was introduced in the initial deployment. The issue was detected by the automated memory utilization alert and resolved by a hotfix deployment within 19 minutes of the alert firing.
+
+The Kubernetes cluster was expanded to accommodate the new search service workload. Two additional memory-optimized nodes were added to the r6i node group. The cluster autoscaler configuration was tuned to scale out more aggressively at 55% memory utilization (previously 70%) to prevent OOM conditions under traffic spikes.
+
+Database performance continued to improve. The primary RDS instance's p95 read latency dropped to 8ms, down from 14ms at the start of the year, following an index review and query optimization pass in late July.
+
+Kafka Pipeline Hardening
+
+The Kafka pipeline, launched at the end of Q2, underwent significant hardening work in Q3 following the discovery of a consumer group rebalancing issue that could cause temporary event duplication under specific network partition scenarios. The issue was reproduced in the staging environment and fixed by implementing idempotent consumer logic with a deduplication window in ClickHouse. No production data was corrupted.
+
+Consumer lag monitoring was improved with new alerts for lag exceeding 10,000 messages on any topic partition. Peak consumer lag observed in Q3 was 4,200 messages during a batch import event that generated an unusual spike in data mutation events.
+
+Engineering Process Improvements
+
+The team introduced architecture decision records (ADRs) as a lightweight documentation format for significant technical decisions. Twelve ADRs were written in Q3 covering decisions on the search infrastructure, the offline sync strategy, the audit log schema, and the ClickHouse deduplication approach. ADRs are stored in the engineering wiki alongside the relevant service documentation.
+
+On-call load was reduced by 22% compared to Q2, measured by total pages per engineer per week. The reduction is attributed to the improved reliability work and the addition of three more engineers to the rotation.
+
+Q4 Planning
+
+Q4 engineering priorities are the Data Warehouse Connectors for Snowflake, BigQuery, and Redshift, completion of the real-time customer analytics dashboard, the first production ML feature (the churn prediction alert in the customer success product), and the infrastructure work required for SOC 2 Type II certification. The SOC 2 audit window opens in November and the engineering team has 14 open controls to address before then.

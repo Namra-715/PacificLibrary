@@ -1,0 +1,39 @@
+Meridian Technologies — Data Platform Team Update Q2 2024
+
+Team Overview
+
+The data platform team was formally established in Q1 2024 with an initial headcount of three engineers. Q2 added two more engineers, bringing the team to five. The team's charter is to build and maintain the internal data infrastructure that supports product analytics, customer reporting, business intelligence, and the AI/ML capabilities being added to the product.
+
+Kafka Pipeline
+
+The real-time event streaming pipeline, the team's primary Q2 project, reached production readiness by the end of June. The pipeline ingests user activity events from the main application via a Kafka producer library integrated into the backend service. Events flow through three Kafka topics: user_actions (clicks, page views, feature usage), data_mutations (create, update, delete operations on customer data), and system_events (job completions, errors, threshold alerts).
+
+Consumers read from these topics and write to three destinations: a ClickHouse cluster for real-time analytics queries, an S3 data lake for historical analysis and ML training data, and the fraud detection service which subscribes to a filtered stream of high-value data mutations.
+
+Current throughput in production is 110,000 events per second at peak, with p99 end-to-end latency (producer to ClickHouse) of 340ms. The pipeline has been running without data loss for 18 consecutive days since launch.
+
+ClickHouse Analytics Cluster
+
+A three-node ClickHouse cluster was provisioned in Q2 to serve as the real-time analytics store. ClickHouse was selected over the previous Redshift-based approach due to its significantly lower query latency for aggregation queries on time-series event data. Benchmark queries that took 4.2 seconds in Redshift complete in 180ms in ClickHouse.
+
+The cluster currently stores 90 days of granular event data (approximately 2.8TB compressed) and is used to power the product analytics dashboard seen by internal teams. Customer-facing analytics features planned for Q3 will also query ClickHouse.
+
+Data Lake
+
+The S3 data lake is organized in a medallion architecture with bronze (raw), silver (cleaned and enriched), and gold (aggregated and modeled) layers. Apache Spark jobs running on EMR process raw events nightly to produce silver and gold layer datasets. Gold layer datasets are registered in the AWS Glue Data Catalog and queryable through Athena.
+
+The data lake currently holds 14 months of historical event data and 26 months of historical application database snapshots taken via the existing pg_dump backup process.
+
+ML Infrastructure
+
+The team set up the initial ML infrastructure in Q2 including an MLflow tracking server for experiment logging, a model registry for versioning trained models, and a SageMaker endpoint for serving predictions. The first production ML model, a churn propensity scorer, was trained on historical customer health and usage data and deployed to production in late June.
+
+The churn model scores all active accounts weekly and writes scores to a database table consumed by the customer success dashboard. Early evaluation shows the model identifies 71% of accounts that churn within 90 days when the score threshold is set to capture 20% of accounts as at-risk. This compares to 45% detection rate with the prior rule-based health scoring system at the same population threshold.
+
+Data Governance
+
+The team drafted a data governance policy in Q2 covering data classification, access control, retention, and quality standards. The policy has been reviewed by Legal and People Operations and is pending final sign-off from the CTO. Implementation of the governance framework, including a data catalog and automated PII detection, is planned for Q3.
+
+Q3 Priorities
+
+Q3 priorities for the data platform team are: launching customer-facing analytics powered by ClickHouse, implementing the data governance framework, beginning work on the feature store that will support future ML models, and integrating the Kafka pipeline with the new audit log system being built by the security team.

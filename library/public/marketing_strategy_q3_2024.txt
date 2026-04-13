@@ -1,0 +1,40 @@
+Meridian Technologies — Marketing Strategy Q3 2024
+Marketing & Growth Team
+
+Q3 Focus Areas
+
+Q3 marketing strategy centers on three priorities: mid-market expansion through account-based marketing, increasing product-led growth conversion from free trial to paid, and building category authority through content and community investment.
+
+Account-Based Marketing
+
+The ABM program targets 120 accounts in the $50M–$500M revenue range across five verticals: financial services, healthcare technology, logistics, professional services, and SaaS companies. These verticals were selected based on analysis of our top 50 customer accounts, which showed disproportionate LTV and lower churn rates in these segments.
+
+Each target account has a dedicated account page in Salesforce with a scoring model that weights firmographic fit, intent signal data from Bombora, and CRM engagement history. Accounts scoring above 75 are flagged for outbound SDR sequencing. Accounts scoring between 50 and 75 receive targeted paid media through LinkedIn Campaign Manager using matched audience lists.
+
+Q3 ABM budget: $420,000, split roughly 40% on paid media, 35% on events and executive dinners, 25% on content and creative production.
+
+Product-Led Growth
+
+The free trial conversion rate from trial start to paid subscription was 18.3% in Q2, up from 14.1% in Q1 following changes to the onboarding flow. The Q3 goal is 22%.
+
+Three initiatives are planned to drive this improvement. First, the activation milestone for free trial users is being changed from "invited one team member" to "completed first data import and viewed a dashboard," which better correlates with long-term retention in cohort analysis. Second, in-app nudges will be added at day 3 and day 7 of the trial for users who have not reached activation. Third, a new email nurture sequence will be introduced for trial users who signed up through organic search, which historically shows lower activation than trials from paid or direct sources.
+
+Content and Community
+
+Meridian will launch a bi-weekly podcast in Q3 targeting operations and data leaders at mid-market companies. The first six episodes have been recorded and the launch is scheduled for July 15th. Distribution will be through Spotify, Apple Podcasts, and YouTube with audiogram clips for LinkedIn promotion.
+
+The company blog will increase publishing cadence from 2 posts per month to 5 posts per month. Three posts per month will be SEO-driven using keyword research from Ahrefs, targeting terms with monthly search volumes between 500 and 5,000 that are relevant to our product category. Two posts per month will be thought leadership pieces attributed to internal subject matter experts.
+
+A private Slack community for Meridian customers will launch in Q3. Initial seeding will use our top 200 most engaged customers identified through product usage data. The community will be moderated by two customer success managers. Monthly virtual events including product feedback sessions and peer roundtables will be hosted within the community.
+
+Paid Acquisition
+
+Paid search budget for Q3 is $280,000. Google Ads accounts for $190,000 of this, targeting bottom-of-funnel terms with demonstrated conversion history. Bing Ads receives $40,000. The remaining $50,000 is allocated to retargeting through Google Display and LinkedIn.
+
+Target blended CAC for Q3 is $1,840, down from $2,150 in Q2. The reduction is expected to come primarily from improved trial-to-paid conversion reducing the number of paid-acquired trials that do not convert.
+
+Brand and Events
+
+Meridian will exhibit at three industry conferences in Q3: OperationsWorld in Chicago (July), DataConnect Summit in San Francisco (August), and the SaaS Growth Forum in New York (September). Total event budget including sponsorship, booth, travel, and staffing is $195,000.
+
+The company will also host its first customer conference, MeridianConnect, in San Francisco on September 18–19. Target attendance is 300 customers and prospects. The event will feature product announcements, customer case study presentations, and hands-on workshops. Early registration opened June 1 with 187 registrations to date.

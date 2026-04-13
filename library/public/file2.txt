@@ -1,0 +1,22 @@
+Meridian Technologies — Product Roadmap Summary
+Q4 2024 Planning Document
+
+The product organization enters Q4 with strong momentum following the successful launches of three major features in the preceding quarter. This document summarizes the planned initiatives, prioritization rationale, and key dependencies for the upcoming period.
+
+Our top priority for Q4 is the launch of the collaborative workspace feature, which has been in beta with a limited set of enterprise customers for the past six weeks. Feedback from beta participants has been overwhelmingly positive, with average session lengths increasing by 34 percent compared to baseline usage. The general availability launch is planned for the third week of Q4, pending final security review sign-off.
+
+The mobile application continues to be a strategic focus. The redesigned onboarding flow shipped in mid-Q3 and improved day-one retention by 12 percentage points. Q4 will see the rollout of the offline mode capability, which has been one of the most consistently requested features in customer surveys over the past two years. The iOS implementation is complete; Android work is on track for completion in early Q4.
+
+We are also advancing our API ecosystem strategy this quarter. The public developer documentation has been overhauled, and a new sandbox environment will allow prospective integration partners to evaluate our APIs without requiring a full commercial agreement. The partner portal is in final testing and represents a meaningful step toward the developer-first positioning outlined in last year's strategic plan.
+
+The primary driver was an engineering department overspend on cloud infrastructure, running 34% over allocated budget.
+
+Customer success tooling will receive significant investment in Q4. The internal dashboard used by our customer success team currently lacks real-time data, forcing manual refresh cycles and creating delays in identifying at-risk accounts. The new tooling will surface churn risk signals automatically and integrate with our existing CRM workflows, reducing the time from signal detection to outreach.
+
+Internationalization work is progressing on schedule. The product will support three additional languages in Q4 — German, Japanese, and Brazilian Portuguese — covering approximately 60 percent of our current waitlist outside English-speaking markets. Localization vendors have been contracted and translation review cycles are underway.
+
+The accessibility audit completed in late Q3 surfaced 14 medium-priority items and two high-priority issues. All high-priority items have been resolved. The medium-priority backlog has been incorporated into the Q4 sprint cadence and will be addressed progressively throughout the quarter rather than in a single focused effort.
+
+Analytics capabilities are being expanded to give customers more visibility into their own usage patterns. The new reporting module will include exportable usage summaries, trend visualizations, and the ability to set usage alerts. Product research indicates this feature is particularly valued by enterprise procurement contacts who require utilization data for internal chargebacks.
+
+Pricing and packaging experiments are planned for later in Q4. The current three-tier structure has served us well but early data suggests a usage-based component could improve expansion revenue from our mid-market segment. Any changes will be validated in a limited rollout before full implementation.

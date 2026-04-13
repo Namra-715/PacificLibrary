@@ -1,0 +1,60 @@
+Meridian Technologies — Information Security Policy
+IT & Security Team | Version 3.1 | Effective January 2024
+
+1. Purpose and Scope
+
+This policy establishes the information security requirements for all Meridian Technologies employees, contractors, and third parties with access to company systems, data, or facilities. It applies to all information assets owned, leased, or managed by Meridian regardless of location or form. Compliance with this policy is mandatory.
+
+2. Data Classification
+
+Meridian classifies data into four tiers:
+
+Public: Information approved for external distribution including marketing materials, product documentation, and public API specifications. No access controls required.
+
+Internal: Information intended for use by all employees but not for external distribution. Includes internal communications, process documentation, and non-sensitive operational data. Stored on company systems with standard access controls.
+
+Confidential: Sensitive business information with restricted access based on role and need. Includes financial data, customer contracts, personnel records, roadmap details, and legal matters. Requires encryption at rest and in transit. Access logged.
+
+Restricted: Highly sensitive information requiring the highest protection. Includes source code, cryptographic keys, acquisition and M&A information, salary bands, and board materials. Access limited to explicitly authorized individuals. Dual-approval required for bulk access or export.
+
+3. Access Control
+
+3.1 Principle of Least Privilege
+All access to systems and data is granted on the basis of minimum necessary permissions to perform the employee's role. Access requests require manager approval through ServiceNow. Privileged access (admin-level access to production systems) requires VP-level approval and is subject to quarterly review.
+
+3.2 Multi-Factor Authentication
+MFA is mandatory for all employee accounts without exception. Acceptable MFA methods are TOTP authenticator apps (Google Authenticator, Authy, 1Password) or hardware security keys (YubiKey). SMS-based MFA is not permitted. MFA must be enrolled within 24 hours of account creation.
+
+3.3 Password Requirements
+Passwords must be at least 16 characters. Passwords must be unique — reuse of the previous 10 passwords is prohibited. Passwords must be stored in the company-approved password manager (1Password). Passwords must not be written down, shared, or transmitted via email or Slack.
+
+3.4 Access Reviews
+All access rights are reviewed quarterly by system owners in coordination with the IT Security team. Access not used in the prior 90 days is subject to revocation. Terminated employees' access is revoked within 2 hours of termination, or immediately for involuntary terminations.
+
+4. Acceptable Use
+
+Company equipment and systems must be used primarily for business purposes. Limited personal use is permitted provided it does not interfere with work performance, consume significant bandwidth, or expose the company to legal or security risk. The following uses are prohibited on company equipment or company network connections: accessing illegal content, running cryptocurrency mining software, installing unauthorized software, connecting unauthorized hardware, and accessing competitor internal systems.
+
+Employees must not connect personal storage devices (USB drives, external hard drives) to company equipment without prior approval from IT Security. Cloud storage services not on the approved list (currently Google Drive, Box, and company-managed S3) must not be used to store company data.
+
+5. Incident Response
+
+Security incidents must be reported to the IT Security team within one hour of discovery by messaging #security-incidents in Slack or emailing security@meridiantech.internal. Employees must not attempt to investigate or remediate a security incident independently. Employees must not discuss suspected incidents on non-secure channels.
+
+The IT Security team will assign a severity level (P1 through P4) to each incident. P1 incidents (active breach, ransomware, data exfiltration) trigger the full incident response plan including executive notification within 30 minutes, legal counsel notification within 2 hours, and regulatory notification assessment within 72 hours.
+
+6. Physical Security
+
+Company offices use badge access for entry. Employees must not share badge access with others or hold doors open for individuals without badges (tailgating). Visitors must be signed in at reception and must be accompanied by an employee at all times.
+
+Clear desk policy applies to all offices: confidential or restricted documents must not be left visible on desks when an employee is away. Secure document shredding bins are available in all offices for disposal of printed confidential materials.
+
+7. Vendor and Third-Party Security
+
+All vendors with access to company systems or customer data must complete the vendor security assessment process before access is granted. The assessment reviews the vendor's security controls, certifications (SOC 2, ISO 27001), data handling practices, and breach history. Vendors are reassessed annually.
+
+Contracts with vendors who process customer data must include the Meridian Data Processing Agreement and security addendum. Vendors must notify Meridian of any security incident affecting Meridian data within 24 hours of discovery.
+
+8. Policy Enforcement
+
+Violations of this policy may result in disciplinary action up to and including termination of employment. Serious violations including deliberate data exfiltration, sharing access credentials, or disabling security controls may be referred to law enforcement. Employees who discover policy violations by others are required to report them to IT Security or People Operations without retaliation risk under the company's whistleblower policy.

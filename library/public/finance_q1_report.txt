@@ -1,0 +1,63 @@
+Meridian Technologies — Financial Report Q1 2024
+Finance Team | For Internal Distribution
+
+Executive Summary
+
+Q1 2024 revenue was $10.8M, 4% above the $10.4M plan. This marks the first quarter of above-plan revenue performance since Q2 2023. Gross margin was 72.4%, up from 70.1% in Q4 2023, reflecting the benefit of the AWS cost optimization program. Net operating loss was $1.6M, an improvement from the $2.4M loss in Q4 2023.
+
+Revenue Breakdown
+
+Subscription revenue: $9.9M (92% of total)
+Professional services: $620,000 (6%)
+One-time setup fees: $280,000 (2%)
+
+New ARR added in Q1: $3.2M
+Expansion ARR: $890,000
+Churned ARR: $310,000
+Net new ARR: $3.78M
+Total ARR at end of Q1: $42.1M
+
+Annual contract value mix: 61% annual contracts, 27% multi-year contracts, 12% monthly contracts. The multi-year contract percentage increased from 19% in Q4 2023, driven by the finance team's initiative to offer a 15% discount on 2-year and 3-year commitments during the January renewal cycle.
+
+Cost of Revenue
+
+Total cost of revenue in Q1 was $2.98M, representing a gross margin of 72.4%. The largest cost of revenue components were hosting and infrastructure ($1.42M), customer support personnel ($890,000), and third-party software licenses ($420,000). Hosting costs declined by $190,000 compared to Q4 2023 due to the AWS Reserved Instance purchases completed in late 2023.
+
+Operating Expenses
+
+Sales and marketing: $4.9M (45% of revenue)
+Research and development: $3.8M (35% of revenue)
+General and administrative: $1.7M (16% of revenue)
+Total operating expenses: $10.4M
+
+Sales and marketing expense as a percentage of revenue decreased from 51% in Q4 2023 to 45% in Q1 2024, reflecting both the revenue growth and the reduction in demand generation spend during January while the marketing team restructured its programs following the Q3 budget overruns.
+
+R&D expense increased in absolute terms from $3.4M in Q4 2023 to $3.8M in Q1 2024, reflecting the six engineering hires completed in Q1. R&D as a percentage of revenue is expected to remain elevated through mid-2024 as the team invests in the AI search and data platform features.
+
+G&A expense of $1.7M is in line with plan. The Q3 2023 legal expenses that inflated G&A have fully rolled off.
+
+Cash Position and Runway
+
+Cash and cash equivalents at March 31, 2024: $28.4M
+Net cash used in operations in Q1: $1.2M
+Projected cash runway at current burn rate: 23 months
+
+The improvement in cash runway from 22 months (reported at the September 2023 board meeting) to 23 months reflects the improved operating performance and the benefit of collecting the large enterprise contracts that closed in Q4 2023.
+
+The company has a $5M revolving credit facility with Silicon Valley Bank, currently undrawn. The facility renews in August 2024 and the finance team is in preliminary discussions with the bank about renewal terms.
+
+Key Metrics
+
+Annual Recurring Revenue: $42.1M
+Monthly Recurring Revenue: $3.51M
+ARR Growth Rate (YoY): 38%
+Net Revenue Retention: 119%
+Gross Revenue Retention: 95.3%
+CAC Payback Period: 18 months (down from 22 months in Q4 2023)
+LTV:CAC Ratio: 4.1x
+
+Q2 Outlook
+
+Q2 revenue plan is $11.2M. The pipeline entering Q2 supports this target with 3.4x coverage on the committed forecast. The main risk to Q2 revenue is the three enterprise deals that have been in negotiation for more than 60 days. If any of the three slip to Q3, Q2 revenue could come in below plan by $400,000 to $750,000.
+
+The finance team is targeting a reduction in net operating loss to $1.2M in Q2, driven by revenue growth outpacing planned headcount additions. Full-year 2024 plan remains a net operating loss of $4.8M, implying breakeven operations in Q4 2024 if revenue and expense targets are achieved.
